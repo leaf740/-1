@@ -1,7 +1,21 @@
 Archive member included to satisfy reference by file (symbol)
 
+D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libstdc++_nano.a(atexit_arm.o)
+                              CMakeFiles/work1.dir/BSP/Src/board_f103.cpp.obj (__aeabi_atexit)
+D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libstdc++_nano.a(del_ops.o)
+                              CMakeFiles/work1.dir/BSP/Src/board_f103.cpp.obj (operator delete(void*, unsigned int))
+D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libstdc++_nano.a(del_op.o)
+                              D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libstdc++_nano.a(del_ops.o) (operator delete(void*))
 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-exit.o)
                               D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/crt0.o (exit)
+D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-malloc.o)
+                              D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libstdc++_nano.a(del_op.o) (free)
+D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-mallocr.o)
+                              D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-malloc.o) (_malloc_r)
+D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-mlock.o)
+                              D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-mallocr.o) (__malloc_lock)
+D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-cxa_atexit.o)
+                              D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libstdc++_nano.a(atexit_arm.o) (__cxa_atexit)
 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-findfp.o)
                               D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-exit.o) (__stdio_exit_handler)
 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-fwalk.o)
@@ -15,11 +29,13 @@ D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-ea
 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-reent.o)
                               D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-closer.o) (errno)
 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-impure.o)
-                              D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-reent.o) (_impure_ptr)
+                              D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-malloc.o) (_impure_ptr)
 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-lseekr.o)
                               D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-stdio.o) (_lseek_r)
 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-readr.o)
                               D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-stdio.o) (_read_r)
+D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-sbrkr.o)
+                              D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-mallocr.o) (_sbrk_r)
 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-writer.o)
                               D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-stdio.o) (_write_r)
 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-errno.o)
@@ -29,15 +45,11 @@ D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-ea
 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-lock.o)
                               D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-findfp.o) (__retarget_lock_init_recursive)
 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-freer.o)
-                              D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-reent.o) (_free_r)
-D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-mallocr.o)
-                              D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-findfp.o) (_malloc_r)
-D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-mlock.o)
-                              D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-freer.o) (__malloc_lock)
+                              D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-malloc.o) (_free_r)
+D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-on_exit_args.o)
+                              D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-cxa_atexit.o) (__on_exit_args)
 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-fflush.o)
                               D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-findfp.o) (_fflush_r)
-D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-sbrkr.o)
-                              D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-mallocr.o) (_sbrk_r)
 
 Discarded input sections
 
@@ -49,8 +61,6 @@ Discarded input sections
  .bss           0x00000000        0x0 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7-m/nofp/crtbegin.o
  .rodata.all_implied_fbits
                 0x00000000       0x24 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7-m/nofp/crtbegin.o
- .data.__dso_handle
-                0x00000000        0x4 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7-m/nofp/crtbegin.o
  .text          0x00000000       0x7c D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/crt0.o
  .data          0x00000000        0x0 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/crt0.o
  .bss           0x00000000        0x0 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/crt0.o
@@ -190,7 +200,7 @@ Discarded input sections
  .debug_macro   0x00000000      0x28e cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio_ex.c.obj
  .debug_macro   0x00000000       0x83 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio_ex.c.obj
  .debug_line    0x00000000      0x4f7 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio_ex.c.obj
- .debug_str     0x00000000    0x83783 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio_ex.c.obj
+ .debug_str     0x00000000    0x83775 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio_ex.c.obj
  .comment       0x00000000       0x47 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio_ex.c.obj
  .debug_frame   0x00000000       0x78 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio_ex.c.obj
  .ARM.attributes
@@ -696,8 +706,6 @@ Discarded input sections
                 0x00000000       0x12 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_uart.c.obj
  .text.HAL_UART_MspDeInit
                 0x00000000       0x12 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_uart.c.obj
- .text.HAL_UART_Transmit
-                0x00000000      0x116 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_uart.c.obj
  .text.HAL_UART_Receive
                 0x00000000      0x12e cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_uart.c.obj
  .text.HAL_UART_Transmit_IT
@@ -778,16 +786,12 @@ Discarded input sections
                 0x00000000       0x3c cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_uart.c.obj
  .text.UART_DMAError
                 0x00000000       0x94 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_uart.c.obj
- .text.UART_WaitOnFlagUntilTimeout
-                0x00000000       0xb2 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_uart.c.obj
  .text.UART_Start_Receive_IT
                 0x00000000       0x72 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_uart.c.obj
  .text.UART_Start_Receive_DMA
                 0x00000000      0x134 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_uart.c.obj
  .text.UART_EndTxTransfer
                 0x00000000       0x4e cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_uart.c.obj
- .text.UART_EndRxTransfer
-                0x00000000       0xc4 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_uart.c.obj
  .text.UART_DMAAbortOnError
                 0x00000000       0x28 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_uart.c.obj
  .text.UART_DMATxAbortCallback
@@ -893,8 +897,6 @@ Discarded input sections
                 0x00000000       0x50 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal.c.obj
  .text.HAL_GetTickFreq
                 0x00000000       0x14 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal.c.obj
- .text.HAL_Delay
-                0x00000000       0x48 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal.c.obj
  .text.HAL_SuspendTick
                 0x00000000       0x1c cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal.c.obj
  .text.HAL_ResumeTick
@@ -1141,7 +1143,7 @@ Discarded input sections
  .debug_macro   0x00000000      0x28e cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc_ex.c.obj
  .debug_macro   0x00000000       0x83 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc_ex.c.obj
  .debug_line    0x00000000      0x6cf cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc_ex.c.obj
- .debug_str     0x00000000    0x838ff cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc_ex.c.obj
+ .debug_str     0x00000000    0x838f1 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc_ex.c.obj
  .comment       0x00000000       0x47 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc_ex.c.obj
  .debug_frame   0x00000000       0x80 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc_ex.c.obj
  .ARM.attributes
@@ -1189,8 +1191,6 @@ Discarded input sections
                 0x00000000      0x178 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio.c.obj
  .text.HAL_GPIO_ReadPin
                 0x00000000       0x2e cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio.c.obj
- .text.HAL_GPIO_TogglePin
-                0x00000000       0x32 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio.c.obj
  .text.HAL_GPIO_LockPin
                 0x00000000       0x4e cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio.c.obj
  .text.HAL_GPIO_EXTI_IRQHandler
@@ -1342,7 +1342,7 @@ Discarded input sections
  .debug_macro   0x00000000      0x28e cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_dma.c.obj
  .debug_macro   0x00000000       0x83 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_dma.c.obj
  .debug_line    0x00000000      0xb6f cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_dma.c.obj
- .debug_str     0x00000000    0x83b29 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_dma.c.obj
+ .debug_str     0x00000000    0x83b1b cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_dma.c.obj
  .comment       0x00000000       0x47 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_dma.c.obj
  .debug_frame   0x00000000      0x208 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_dma.c.obj
  .ARM.attributes
@@ -1583,7 +1583,7 @@ Discarded input sections
  .debug_macro   0x00000000      0x28e cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_pwr.c.obj
  .debug_macro   0x00000000       0x83 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_pwr.c.obj
  .debug_line    0x00000000      0x709 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_pwr.c.obj
- .debug_str     0x00000000    0x83cb7 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_pwr.c.obj
+ .debug_str     0x00000000    0x83ca9 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_pwr.c.obj
  .comment       0x00000000       0x47 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_pwr.c.obj
  .debug_frame   0x00000000      0x270 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_pwr.c.obj
  .ARM.attributes
@@ -1700,7 +1700,7 @@ Discarded input sections
  .debug_macro   0x00000000      0x28e cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_flash.c.obj
  .debug_macro   0x00000000       0x83 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_flash.c.obj
  .debug_line    0x00000000      0x819 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_flash.c.obj
- .debug_str     0x00000000    0x83a5b cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_flash.c.obj
+ .debug_str     0x00000000    0x83a4d cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_flash.c.obj
  .comment       0x00000000       0x47 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_flash.c.obj
  .debug_frame   0x00000000      0x20c cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_flash.c.obj
  .ARM.attributes
@@ -1820,7 +1820,7 @@ Discarded input sections
  .debug_macro   0x00000000      0x28e cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_flash_ex.c.obj
  .debug_macro   0x00000000       0x83 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_flash_ex.c.obj
  .debug_line    0x00000000      0x92c cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_flash_ex.c.obj
- .debug_str     0x00000000    0x83c09 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_flash_ex.c.obj
+ .debug_str     0x00000000    0x83bfb cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_flash_ex.c.obj
  .comment       0x00000000       0x47 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_flash_ex.c.obj
  .debug_frame   0x00000000      0x258 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_flash_ex.c.obj
  .ARM.attributes
@@ -1926,7 +1926,7 @@ Discarded input sections
  .debug_macro   0x00000000      0x28e cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_exti.c.obj
  .debug_macro   0x00000000       0x83 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_exti.c.obj
  .debug_line    0x00000000      0x7af cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_exti.c.obj
- .debug_str     0x00000000    0x83902 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_exti.c.obj
+ .debug_str     0x00000000    0x838f4 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_exti.c.obj
  .comment       0x00000000       0x47 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_exti.c.obj
  .debug_frame   0x00000000      0x174 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_exti.c.obj
  .ARM.attributes
@@ -2293,7 +2293,7 @@ Discarded input sections
  .debug_macro   0x00000000       0x6a CMakeFiles/work1.dir/Core/Src/sysmem.c.obj
  .debug_macro   0x00000000      0x1df CMakeFiles/work1.dir/Core/Src/sysmem.c.obj
  .debug_line    0x00000000      0x23d CMakeFiles/work1.dir/Core/Src/sysmem.c.obj
- .debug_str     0x00000000     0x70b1 CMakeFiles/work1.dir/Core/Src/sysmem.c.obj
+ .debug_str     0x00000000     0x70a3 CMakeFiles/work1.dir/Core/Src/sysmem.c.obj
  .comment       0x00000000       0x47 CMakeFiles/work1.dir/Core/Src/sysmem.c.obj
  .debug_frame   0x00000000       0x34 CMakeFiles/work1.dir/Core/Src/sysmem.c.obj
  .ARM.attributes
@@ -2424,7 +2424,7 @@ Discarded input sections
  .debug_macro   0x00000000       0x16 CMakeFiles/work1.dir/Core/Src/syscalls.c.obj
  .debug_macro   0x00000000       0xce CMakeFiles/work1.dir/Core/Src/syscalls.c.obj
  .debug_line    0x00000000      0x561 CMakeFiles/work1.dir/Core/Src/syscalls.c.obj
- .debug_str     0x00000000     0x93ac CMakeFiles/work1.dir/Core/Src/syscalls.c.obj
+ .debug_str     0x00000000     0x939e CMakeFiles/work1.dir/Core/Src/syscalls.c.obj
  .comment       0x00000000       0x47 CMakeFiles/work1.dir/Core/Src/syscalls.c.obj
  .debug_frame   0x00000000      0x2ac CMakeFiles/work1.dir/Core/Src/syscalls.c.obj
  .ARM.attributes
@@ -2432,6 +2432,141 @@ Discarded input sections
  .text          0x00000000       0x14 CMakeFiles/work1.dir/startup_stm32f103xb.s.obj
  .data          0x00000000        0x0 CMakeFiles/work1.dir/startup_stm32f103xb.s.obj
  .bss           0x00000000        0x0 CMakeFiles/work1.dir/startup_stm32f103xb.s.obj
+ .group         0x00000000        0x8 CMakeFiles/work1.dir/Application/Src/app_main.cpp.obj
+ .group         0x00000000        0xc CMakeFiles/work1.dir/Application/Src/app_main.cpp.obj
+ .group         0x00000000        0xc CMakeFiles/work1.dir/Application/Src/app_main.cpp.obj
+ .group         0x00000000        0xc CMakeFiles/work1.dir/Application/Src/app_main.cpp.obj
+ .group         0x00000000        0xc CMakeFiles/work1.dir/Application/Src/app_main.cpp.obj
+ .group         0x00000000        0xc CMakeFiles/work1.dir/Application/Src/app_main.cpp.obj
+ .group         0x00000000        0xc CMakeFiles/work1.dir/Application/Src/app_main.cpp.obj
+ .group         0x00000000        0xc CMakeFiles/work1.dir/Application/Src/app_main.cpp.obj
+ .group         0x00000000        0xc CMakeFiles/work1.dir/Application/Src/app_main.cpp.obj
+ .group         0x00000000        0xc CMakeFiles/work1.dir/Application/Src/app_main.cpp.obj
+ .group         0x00000000        0xc CMakeFiles/work1.dir/Application/Src/app_main.cpp.obj
+ .group         0x00000000        0xc CMakeFiles/work1.dir/Application/Src/app_main.cpp.obj
+ .group         0x00000000        0xc CMakeFiles/work1.dir/Application/Src/app_main.cpp.obj
+ .group         0x00000000        0xc CMakeFiles/work1.dir/Application/Src/app_main.cpp.obj
+ .group         0x00000000        0xc CMakeFiles/work1.dir/Application/Src/app_main.cpp.obj
+ .group         0x00000000        0xc CMakeFiles/work1.dir/Application/Src/app_main.cpp.obj
+ .group         0x00000000        0xc CMakeFiles/work1.dir/Application/Src/app_main.cpp.obj
+ .text          0x00000000        0x0 CMakeFiles/work1.dir/Application/Src/app_main.cpp.obj
+ .data          0x00000000        0x0 CMakeFiles/work1.dir/Application/Src/app_main.cpp.obj
+ .bss           0x00000000        0x0 CMakeFiles/work1.dir/Application/Src/app_main.cpp.obj
+ .debug_macro   0x00000000       0x22 CMakeFiles/work1.dir/Application/Src/app_main.cpp.obj
+ .debug_macro   0x00000000       0x8e CMakeFiles/work1.dir/Application/Src/app_main.cpp.obj
+ .debug_macro   0x00000000       0x51 CMakeFiles/work1.dir/Application/Src/app_main.cpp.obj
+ .debug_macro   0x00000000      0x103 CMakeFiles/work1.dir/Application/Src/app_main.cpp.obj
+ .debug_macro   0x00000000       0x6a CMakeFiles/work1.dir/Application/Src/app_main.cpp.obj
+ .debug_macro   0x00000000      0x1df CMakeFiles/work1.dir/Application/Src/app_main.cpp.obj
+ .group         0x00000000        0x8 CMakeFiles/work1.dir/BSP/Src/board_f103.cpp.obj
+ .group         0x00000000        0x8 CMakeFiles/work1.dir/BSP/Src/board_f103.cpp.obj
+ .group         0x00000000        0xc CMakeFiles/work1.dir/BSP/Src/board_f103.cpp.obj
+ .group         0x00000000       0x14 CMakeFiles/work1.dir/BSP/Src/board_f103.cpp.obj
+ .group         0x00000000        0xc CMakeFiles/work1.dir/BSP/Src/board_f103.cpp.obj
+ .group         0x00000000       0x14 CMakeFiles/work1.dir/BSP/Src/board_f103.cpp.obj
+ .group         0x00000000       0x14 CMakeFiles/work1.dir/BSP/Src/board_f103.cpp.obj
+ .group         0x00000000        0xc CMakeFiles/work1.dir/BSP/Src/board_f103.cpp.obj
+ .group         0x00000000        0xc CMakeFiles/work1.dir/BSP/Src/board_f103.cpp.obj
+ .group         0x00000000        0xc CMakeFiles/work1.dir/BSP/Src/board_f103.cpp.obj
+ .group         0x00000000        0xc CMakeFiles/work1.dir/BSP/Src/board_f103.cpp.obj
+ .group         0x00000000        0xc CMakeFiles/work1.dir/BSP/Src/board_f103.cpp.obj
+ .group         0x00000000        0xc CMakeFiles/work1.dir/BSP/Src/board_f103.cpp.obj
+ .group         0x00000000        0xc CMakeFiles/work1.dir/BSP/Src/board_f103.cpp.obj
+ .group         0x00000000        0xc CMakeFiles/work1.dir/BSP/Src/board_f103.cpp.obj
+ .group         0x00000000        0xc CMakeFiles/work1.dir/BSP/Src/board_f103.cpp.obj
+ .group         0x00000000        0xc CMakeFiles/work1.dir/BSP/Src/board_f103.cpp.obj
+ .group         0x00000000        0xc CMakeFiles/work1.dir/BSP/Src/board_f103.cpp.obj
+ .group         0x00000000        0xc CMakeFiles/work1.dir/BSP/Src/board_f103.cpp.obj
+ .group         0x00000000        0xc CMakeFiles/work1.dir/BSP/Src/board_f103.cpp.obj
+ .group         0x00000000        0xc CMakeFiles/work1.dir/BSP/Src/board_f103.cpp.obj
+ .group         0x00000000        0xc CMakeFiles/work1.dir/BSP/Src/board_f103.cpp.obj
+ .group         0x00000000        0xc CMakeFiles/work1.dir/BSP/Src/board_f103.cpp.obj
+ .group         0x00000000        0xc CMakeFiles/work1.dir/BSP/Src/board_f103.cpp.obj
+ .group         0x00000000        0xc CMakeFiles/work1.dir/BSP/Src/board_f103.cpp.obj
+ .group         0x00000000        0xc CMakeFiles/work1.dir/BSP/Src/board_f103.cpp.obj
+ .group         0x00000000        0xc CMakeFiles/work1.dir/BSP/Src/board_f103.cpp.obj
+ .group         0x00000000        0xc CMakeFiles/work1.dir/BSP/Src/board_f103.cpp.obj
+ .group         0x00000000        0xc CMakeFiles/work1.dir/BSP/Src/board_f103.cpp.obj
+ .group         0x00000000        0xc CMakeFiles/work1.dir/BSP/Src/board_f103.cpp.obj
+ .group         0x00000000        0xc CMakeFiles/work1.dir/BSP/Src/board_f103.cpp.obj
+ .group         0x00000000        0xc CMakeFiles/work1.dir/BSP/Src/board_f103.cpp.obj
+ .group         0x00000000        0xc CMakeFiles/work1.dir/BSP/Src/board_f103.cpp.obj
+ .group         0x00000000        0xc CMakeFiles/work1.dir/BSP/Src/board_f103.cpp.obj
+ .group         0x00000000        0xc CMakeFiles/work1.dir/BSP/Src/board_f103.cpp.obj
+ .group         0x00000000        0xc CMakeFiles/work1.dir/BSP/Src/board_f103.cpp.obj
+ .group         0x00000000        0xc CMakeFiles/work1.dir/BSP/Src/board_f103.cpp.obj
+ .group         0x00000000        0xc CMakeFiles/work1.dir/BSP/Src/board_f103.cpp.obj
+ .group         0x00000000        0xc CMakeFiles/work1.dir/BSP/Src/board_f103.cpp.obj
+ .group         0x00000000        0xc CMakeFiles/work1.dir/BSP/Src/board_f103.cpp.obj
+ .group         0x00000000        0xc CMakeFiles/work1.dir/BSP/Src/board_f103.cpp.obj
+ .group         0x00000000        0xc CMakeFiles/work1.dir/BSP/Src/board_f103.cpp.obj
+ .group         0x00000000        0xc CMakeFiles/work1.dir/BSP/Src/board_f103.cpp.obj
+ .group         0x00000000        0xc CMakeFiles/work1.dir/BSP/Src/board_f103.cpp.obj
+ .group         0x00000000        0xc CMakeFiles/work1.dir/BSP/Src/board_f103.cpp.obj
+ .group         0x00000000        0xc CMakeFiles/work1.dir/BSP/Src/board_f103.cpp.obj
+ .group         0x00000000        0xc CMakeFiles/work1.dir/BSP/Src/board_f103.cpp.obj
+ .group         0x00000000        0xc CMakeFiles/work1.dir/BSP/Src/board_f103.cpp.obj
+ .group         0x00000000        0xc CMakeFiles/work1.dir/BSP/Src/board_f103.cpp.obj
+ .group         0x00000000        0xc CMakeFiles/work1.dir/BSP/Src/board_f103.cpp.obj
+ .group         0x00000000        0xc CMakeFiles/work1.dir/BSP/Src/board_f103.cpp.obj
+ .group         0x00000000        0xc CMakeFiles/work1.dir/BSP/Src/board_f103.cpp.obj
+ .group         0x00000000        0xc CMakeFiles/work1.dir/BSP/Src/board_f103.cpp.obj
+ .group         0x00000000        0xc CMakeFiles/work1.dir/BSP/Src/board_f103.cpp.obj
+ .text          0x00000000        0x0 CMakeFiles/work1.dir/BSP/Src/board_f103.cpp.obj
+ .data          0x00000000        0x0 CMakeFiles/work1.dir/BSP/Src/board_f103.cpp.obj
+ .bss           0x00000000        0x0 CMakeFiles/work1.dir/BSP/Src/board_f103.cpp.obj
+ .debug_macro   0x00000000      0xc10 CMakeFiles/work1.dir/BSP/Src/board_f103.cpp.obj
+ .debug_macro   0x00000000      0x21b CMakeFiles/work1.dir/BSP/Src/board_f103.cpp.obj
+ .debug_macro   0x00000000       0x2e CMakeFiles/work1.dir/BSP/Src/board_f103.cpp.obj
+ .debug_macro   0x00000000       0x22 CMakeFiles/work1.dir/BSP/Src/board_f103.cpp.obj
+ .debug_macro   0x00000000       0x1c CMakeFiles/work1.dir/BSP/Src/board_f103.cpp.obj
+ .debug_macro   0x00000000       0x22 CMakeFiles/work1.dir/BSP/Src/board_f103.cpp.obj
+ .debug_macro   0x00000000       0x8e CMakeFiles/work1.dir/BSP/Src/board_f103.cpp.obj
+ .debug_macro   0x00000000       0x51 CMakeFiles/work1.dir/BSP/Src/board_f103.cpp.obj
+ .debug_macro   0x00000000      0x103 CMakeFiles/work1.dir/BSP/Src/board_f103.cpp.obj
+ .debug_macro   0x00000000       0x6a CMakeFiles/work1.dir/BSP/Src/board_f103.cpp.obj
+ .debug_macro   0x00000000      0x1df CMakeFiles/work1.dir/BSP/Src/board_f103.cpp.obj
+ .debug_macro   0x00000000       0x1c CMakeFiles/work1.dir/BSP/Src/board_f103.cpp.obj
+ .debug_macro   0x00000000       0x22 CMakeFiles/work1.dir/BSP/Src/board_f103.cpp.obj
+ .debug_macro   0x00000000       0xbd CMakeFiles/work1.dir/BSP/Src/board_f103.cpp.obj
+ .debug_macro   0x00000000     0xe09e CMakeFiles/work1.dir/BSP/Src/board_f103.cpp.obj
+ .debug_macro   0x00000000       0x6d CMakeFiles/work1.dir/BSP/Src/board_f103.cpp.obj
+ .debug_macro   0x00000000     0x34a2 CMakeFiles/work1.dir/BSP/Src/board_f103.cpp.obj
+ .debug_macro   0x00000000      0x197 CMakeFiles/work1.dir/BSP/Src/board_f103.cpp.obj
+ .debug_macro   0x00000000       0x5c CMakeFiles/work1.dir/BSP/Src/board_f103.cpp.obj
+ .debug_macro   0x00000000      0x5bc CMakeFiles/work1.dir/BSP/Src/board_f103.cpp.obj
+ .debug_macro   0x00000000      0x289 CMakeFiles/work1.dir/BSP/Src/board_f103.cpp.obj
+ .debug_macro   0x00000000      0x1cb CMakeFiles/work1.dir/BSP/Src/board_f103.cpp.obj
+ .debug_macro   0x00000000      0x114 CMakeFiles/work1.dir/BSP/Src/board_f103.cpp.obj
+ .debug_macro   0x00000000      0x1b2 CMakeFiles/work1.dir/BSP/Src/board_f103.cpp.obj
+ .debug_macro   0x00000000       0x27 CMakeFiles/work1.dir/BSP/Src/board_f103.cpp.obj
+ .debug_macro   0x00000000      0x136 CMakeFiles/work1.dir/BSP/Src/board_f103.cpp.obj
+ .debug_macro   0x00000000      0x1bc CMakeFiles/work1.dir/BSP/Src/board_f103.cpp.obj
+ .debug_macro   0x00000000       0x34 CMakeFiles/work1.dir/BSP/Src/board_f103.cpp.obj
+ .debug_macro   0x00000000       0x3c CMakeFiles/work1.dir/BSP/Src/board_f103.cpp.obj
+ .debug_macro   0x00000000       0x57 CMakeFiles/work1.dir/BSP/Src/board_f103.cpp.obj
+ .debug_macro   0x00000000       0x87 CMakeFiles/work1.dir/BSP/Src/board_f103.cpp.obj
+ .debug_macro   0x00000000      0x240 CMakeFiles/work1.dir/BSP/Src/board_f103.cpp.obj
+ .debug_macro   0x00000000      0x140 CMakeFiles/work1.dir/BSP/Src/board_f103.cpp.obj
+ .debug_macro   0x00000000      0x8ed CMakeFiles/work1.dir/BSP/Src/board_f103.cpp.obj
+ .debug_macro   0x00000000      0x28e CMakeFiles/work1.dir/BSP/Src/board_f103.cpp.obj
+ .debug_macro   0x00000000       0x83 CMakeFiles/work1.dir/BSP/Src/board_f103.cpp.obj
+ .debug_macro   0x00000000      0x1f2 CMakeFiles/work1.dir/BSP/Src/board_f103.cpp.obj
+ .debug_macro   0x00000000       0x10 CMakeFiles/work1.dir/BSP/Src/board_f103.cpp.obj
+ .debug_macro   0x00000000       0xc1 CMakeFiles/work1.dir/BSP/Src/board_f103.cpp.obj
+ .debug_macro   0x00000000       0xed CMakeFiles/work1.dir/BSP/Src/board_f103.cpp.obj
+ .debug_macro   0x00000000      0x45d CMakeFiles/work1.dir/BSP/Src/board_f103.cpp.obj
+ .debug_macro   0x00000000       0x28 CMakeFiles/work1.dir/BSP/Src/board_f103.cpp.obj
+ .debug_macro   0x00000000      0x719 CMakeFiles/work1.dir/BSP/Src/board_f103.cpp.obj
+ .text          0x00000000        0x0 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libstdc++_nano.a(atexit_arm.o)
+ .data          0x00000000        0x0 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libstdc++_nano.a(atexit_arm.o)
+ .bss           0x00000000        0x0 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libstdc++_nano.a(atexit_arm.o)
+ .text          0x00000000        0x0 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libstdc++_nano.a(del_ops.o)
+ .data          0x00000000        0x0 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libstdc++_nano.a(del_ops.o)
+ .bss           0x00000000        0x0 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libstdc++_nano.a(del_ops.o)
+ .text          0x00000000        0x0 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libstdc++_nano.a(del_op.o)
+ .data          0x00000000        0x0 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libstdc++_nano.a(del_op.o)
+ .bss           0x00000000        0x0 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libstdc++_nano.a(del_op.o)
  .text          0x00000000        0x0 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-exit.o)
  .data          0x00000000        0x0 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-exit.o)
  .bss           0x00000000        0x0 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-exit.o)
@@ -2439,6 +2574,27 @@ Discarded input sections
  .debug_frame   0x00000000       0x28 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-exit.o)
  .ARM.attributes
                 0x00000000       0x2d D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-exit.o)
+ .text          0x00000000        0x0 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-malloc.o)
+ .data          0x00000000        0x0 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-malloc.o)
+ .bss           0x00000000        0x0 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-malloc.o)
+ .text.malloc   0x00000000       0x10 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-malloc.o)
+ .text          0x00000000        0x0 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-mallocr.o)
+ .data          0x00000000        0x0 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-mallocr.o)
+ .bss           0x00000000        0x0 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-mallocr.o)
+ .text.sbrk_aligned
+                0x00000000       0x44 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-mallocr.o)
+ .text._malloc_r
+                0x00000000      0x100 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-mallocr.o)
+ .bss.__malloc_sbrk_start
+                0x00000000        0x4 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-mallocr.o)
+ .text          0x00000000        0x0 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-mlock.o)
+ .data          0x00000000        0x0 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-mlock.o)
+ .bss           0x00000000        0x0 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-mlock.o)
+ .text          0x00000000        0x0 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-cxa_atexit.o)
+ .data          0x00000000        0x0 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-cxa_atexit.o)
+ .bss           0x00000000        0x0 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-cxa_atexit.o)
+ .rodata.__cxa_atexit_dummy
+                0x00000000        0x4 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-cxa_atexit.o)
  .text          0x00000000        0x0 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-findfp.o)
  .data          0x00000000        0x0 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-findfp.o)
  .bss           0x00000000        0x0 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-findfp.o)
@@ -2464,12 +2620,8 @@ Discarded input sections
  .text.__fp_unlock_all
                 0x00000000       0x1c D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-findfp.o)
  .data.__sglue  0x00000000        0xc D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-findfp.o)
- .bss.__sf      0x00000000      0x138 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-findfp.o)
  .bss.__stdio_exit_handler
                 0x00000000        0x4 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-findfp.o)
- .debug_frame   0x00000000      0x144 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-findfp.o)
- .ARM.attributes
-                0x00000000       0x2d D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-findfp.o)
  .text          0x00000000        0x0 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-fwalk.o)
  .data          0x00000000        0x0 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-fwalk.o)
  .bss           0x00000000        0x0 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-fwalk.o)
@@ -2515,12 +2667,6 @@ Discarded input sections
  .text          0x00000000        0x0 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-impure.o)
  .data          0x00000000        0x0 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-impure.o)
  .bss           0x00000000        0x0 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-impure.o)
- .data._impure_ptr
-                0x00000000        0x4 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-impure.o)
- .data._impure_data
-                0x00000000       0x4c D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-impure.o)
- .ARM.attributes
-                0x00000000       0x2d D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-impure.o)
  .text          0x00000000        0x0 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-lseekr.o)
  .data          0x00000000        0x0 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-lseekr.o)
  .bss           0x00000000        0x0 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-lseekr.o)
@@ -2536,6 +2682,13 @@ Discarded input sections
  .debug_frame   0x00000000       0x2c D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-readr.o)
  .ARM.attributes
                 0x00000000       0x2d D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-readr.o)
+ .text          0x00000000        0x0 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-sbrkr.o)
+ .data          0x00000000        0x0 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-sbrkr.o)
+ .bss           0x00000000        0x0 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-sbrkr.o)
+ .text._sbrk_r  0x00000000       0x20 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-sbrkr.o)
+ .debug_frame   0x00000000       0x2c D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-sbrkr.o)
+ .ARM.attributes
+                0x00000000       0x2d D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-sbrkr.o)
  .text          0x00000000        0x0 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-writer.o)
  .data          0x00000000        0x0 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-writer.o)
  .bss           0x00000000        0x0 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-writer.o)
@@ -2567,15 +2720,11 @@ Discarded input sections
                 0x00000000        0x2 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-lock.o)
  .text.__retarget_lock_acquire
                 0x00000000        0x2 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-lock.o)
- .text.__retarget_lock_acquire_recursive
-                0x00000000        0x2 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-lock.o)
  .text.__retarget_lock_try_acquire
                 0x00000000        0x4 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-lock.o)
  .text.__retarget_lock_try_acquire_recursive
                 0x00000000        0x4 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-lock.o)
  .text.__retarget_lock_release
-                0x00000000        0x2 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-lock.o)
- .text.__retarget_lock_release_recursive
                 0x00000000        0x2 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-lock.o)
  .bss.__lock___arc4random_mutex
                 0x00000000        0x1 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-lock.o)
@@ -2585,48 +2734,24 @@ Discarded input sections
                 0x00000000        0x1 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-lock.o)
  .bss.__lock___env_recursive_mutex
                 0x00000000        0x1 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-lock.o)
- .bss.__lock___malloc_recursive_mutex
-                0x00000000        0x1 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-lock.o)
  .bss.__lock___at_quick_exit_mutex
                 0x00000000        0x1 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-lock.o)
  .bss.__lock___atexit_recursive_mutex
                 0x00000000        0x1 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-lock.o)
  .bss.__lock___sfp_recursive_mutex
                 0x00000000        0x1 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-lock.o)
- .debug_frame   0x00000000       0xb0 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-lock.o)
- .ARM.attributes
-                0x00000000       0x2d D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-lock.o)
  .text          0x00000000        0x0 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-freer.o)
  .data          0x00000000        0x0 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-freer.o)
  .bss           0x00000000        0x0 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-freer.o)
- .text._free_r  0x00000000       0x90 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-freer.o)
- .debug_frame   0x00000000       0x38 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-freer.o)
+ .text          0x00000000        0x0 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-on_exit_args.o)
+ .data          0x00000000        0x0 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-on_exit_args.o)
+ .bss           0x00000000        0x0 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-on_exit_args.o)
+ .rodata.__on_exit_args
+                0x00000000        0x4 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-on_exit_args.o)
+ .bss._on_exit_args_instance
+                0x00000000      0x108 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-on_exit_args.o)
  .ARM.attributes
-                0x00000000       0x2d D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-freer.o)
- .text          0x00000000        0x0 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-mallocr.o)
- .data          0x00000000        0x0 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-mallocr.o)
- .bss           0x00000000        0x0 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-mallocr.o)
- .text.sbrk_aligned
-                0x00000000       0x44 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-mallocr.o)
- .text._malloc_r
-                0x00000000      0x100 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-mallocr.o)
- .bss.__malloc_sbrk_start
-                0x00000000        0x4 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-mallocr.o)
- .bss.__malloc_free_list
-                0x00000000        0x4 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-mallocr.o)
- .debug_frame   0x00000000       0x50 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-mallocr.o)
- .ARM.attributes
-                0x00000000       0x2d D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-mallocr.o)
- .text          0x00000000        0x0 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-mlock.o)
- .data          0x00000000        0x0 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-mlock.o)
- .bss           0x00000000        0x0 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-mlock.o)
- .text.__malloc_lock
-                0x00000000        0xc D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-mlock.o)
- .text.__malloc_unlock
-                0x00000000        0xc D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-mlock.o)
- .debug_frame   0x00000000       0x30 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-mlock.o)
- .ARM.attributes
-                0x00000000       0x2d D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-mlock.o)
+                0x00000000       0x2d D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-on_exit_args.o)
  .text          0x00000000        0x0 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-fflush.o)
  .data          0x00000000        0x0 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-fflush.o)
  .bss           0x00000000        0x0 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-fflush.o)
@@ -2638,13 +2763,6 @@ Discarded input sections
  .debug_frame   0x00000000       0x5c D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-fflush.o)
  .ARM.attributes
                 0x00000000       0x2d D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-fflush.o)
- .text          0x00000000        0x0 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-sbrkr.o)
- .data          0x00000000        0x0 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-sbrkr.o)
- .bss           0x00000000        0x0 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-sbrkr.o)
- .text._sbrk_r  0x00000000       0x20 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-sbrkr.o)
- .debug_frame   0x00000000       0x2c D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-sbrkr.o)
- .ARM.attributes
-                0x00000000       0x2d D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-sbrkr.o)
  .text          0x00000000        0x0 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7-m/nofp/crtend.o
  .data          0x00000000        0x0 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7-m/nofp/crtend.o
  .bss           0x00000000        0x0 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7-m/nofp/crtend.o
@@ -2689,6 +2807,9 @@ LOAD CMakeFiles/work1.dir/Core/Src/stm32f1xx_hal_timebase_tim.c.obj
 LOAD CMakeFiles/work1.dir/Core/Src/sysmem.c.obj
 LOAD CMakeFiles/work1.dir/Core/Src/syscalls.c.obj
 LOAD CMakeFiles/work1.dir/startup_stm32f103xb.s.obj
+LOAD CMakeFiles/work1.dir/Application/Src/app_main.cpp.obj
+LOAD CMakeFiles/work1.dir/BSP/Src/board_f103.cpp.obj
+LOAD D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libstdc++_nano.a
 LOAD D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libm.a
 START GROUP
 LOAD D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7-m/nofp\libgcc.a
@@ -2713,7 +2834,7 @@ LOAD D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7-m/nofp/cr
                 0x08000000                g_pfnVectors
                 0x0800010c                        . = ALIGN (0x4)
 
-.text           0x0800010c     0x1988
+.text           0x0800010c     0x21ec
                 0x0800010c                        . = ALIGN (0x4)
  *(.text)
  *(.text*)
@@ -2764,290 +2885,435 @@ LOAD D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7-m/nofp/cr
  .text.HAL_UART_Init
                 0x08000620       0xa0 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_uart.c.obj
                 0x08000620                HAL_UART_Init
+ .text.HAL_UART_Transmit
+                0x080006c0      0x116 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_uart.c.obj
+                0x080006c0                HAL_UART_Transmit
+ .text.UART_WaitOnFlagUntilTimeout
+                0x080007d6       0xb2 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_uart.c.obj
+ .text.UART_EndRxTransfer
+                0x08000888       0xc4 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_uart.c.obj
  .text.UART_SetConfig
-                0x080006c0      0x11c cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_uart.c.obj
+                0x0800094c      0x11c cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_uart.c.obj
  .text.HAL_Init
-                0x080007dc       0x2c cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal.c.obj
-                0x080007dc                HAL_Init
+                0x08000a68       0x2c cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal.c.obj
+                0x08000a68                HAL_Init
  .text.HAL_IncTick
-                0x08000808       0x24 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal.c.obj
-                0x08000808                HAL_IncTick
+                0x08000a94       0x24 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal.c.obj
+                0x08000a94                HAL_IncTick
  .text.HAL_GetTick
-                0x0800082c       0x14 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal.c.obj
-                0x0800082c                HAL_GetTick
+                0x08000ab8       0x14 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal.c.obj
+                0x08000ab8                HAL_GetTick
+ .text.HAL_Delay
+                0x08000acc       0x48 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal.c.obj
+                0x08000acc                HAL_Delay
  .text.HAL_RCC_OscConfig
-                0x08000840      0x504 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.c.obj
-                0x08000840                HAL_RCC_OscConfig
+                0x08000b14      0x504 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.c.obj
+                0x08000b14                HAL_RCC_OscConfig
  .text.HAL_RCC_ClockConfig
-                0x08000d44      0x1d4 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.c.obj
-                0x08000d44                HAL_RCC_ClockConfig
+                0x08001018      0x1d4 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.c.obj
+                0x08001018                HAL_RCC_ClockConfig
  .text.HAL_RCC_GetSysClockFreq
-                0x08000f18       0xa8 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.c.obj
-                0x08000f18                HAL_RCC_GetSysClockFreq
+                0x080011ec       0xa8 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.c.obj
+                0x080011ec                HAL_RCC_GetSysClockFreq
  .text.HAL_RCC_GetHCLKFreq
-                0x08000fc0       0x14 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.c.obj
-                0x08000fc0                HAL_RCC_GetHCLKFreq
+                0x08001294       0x14 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.c.obj
+                0x08001294                HAL_RCC_GetHCLKFreq
  .text.HAL_RCC_GetPCLK1Freq
-                0x08000fd4       0x28 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.c.obj
-                0x08000fd4                HAL_RCC_GetPCLK1Freq
+                0x080012a8       0x28 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.c.obj
+                0x080012a8                HAL_RCC_GetPCLK1Freq
  .text.HAL_RCC_GetPCLK2Freq
-                0x08000ffc       0x28 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.c.obj
-                0x08000ffc                HAL_RCC_GetPCLK2Freq
+                0x080012d0       0x28 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.c.obj
+                0x080012d0                HAL_RCC_GetPCLK2Freq
  .text.HAL_RCC_GetClockConfig
-                0x08001024       0x60 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.c.obj
-                0x08001024                HAL_RCC_GetClockConfig
+                0x080012f8       0x60 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.c.obj
+                0x080012f8                HAL_RCC_GetClockConfig
  .text.RCC_Delay
-                0x08001084       0x3c cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.c.obj
+                0x08001358       0x3c cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.c.obj
  .text.HAL_GPIO_Init
-                0x080010c0      0x308 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio.c.obj
-                0x080010c0                HAL_GPIO_Init
+                0x08001394      0x308 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio.c.obj
+                0x08001394                HAL_GPIO_Init
  .text.HAL_GPIO_WritePin
-                0x080013c8       0x30 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio.c.obj
-                0x080013c8                HAL_GPIO_WritePin
+                0x0800169c       0x30 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio.c.obj
+                0x0800169c                HAL_GPIO_WritePin
+ .text.HAL_GPIO_TogglePin
+                0x080016cc       0x32 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio.c.obj
+                0x080016cc                HAL_GPIO_TogglePin
+ *fill*         0x080016fe        0x2 
  .text.__NVIC_SetPriorityGrouping
-                0x080013f8       0x48 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.c.obj
+                0x08001700       0x48 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.c.obj
  .text.__NVIC_GetPriorityGrouping
-                0x08001440       0x1c cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.c.obj
+                0x08001748       0x1c cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.c.obj
  .text.__NVIC_EnableIRQ
-                0x0800145c       0x38 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.c.obj
+                0x08001764       0x38 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.c.obj
  .text.__NVIC_SetPriority
-                0x08001494       0x54 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.c.obj
+                0x0800179c       0x54 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.c.obj
  .text.NVIC_EncodePriority
-                0x080014e8       0x64 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.c.obj
+                0x080017f0       0x64 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.c.obj
  .text.HAL_NVIC_SetPriorityGrouping
-                0x0800154c       0x16 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.c.obj
-                0x0800154c                HAL_NVIC_SetPriorityGrouping
+                0x08001854       0x16 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.c.obj
+                0x08001854                HAL_NVIC_SetPriorityGrouping
  .text.HAL_NVIC_SetPriority
-                0x08001562       0x38 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.c.obj
-                0x08001562                HAL_NVIC_SetPriority
+                0x0800186a       0x38 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.c.obj
+                0x0800186a                HAL_NVIC_SetPriority
  .text.HAL_NVIC_EnableIRQ
-                0x0800159a       0x1c cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.c.obj
-                0x0800159a                HAL_NVIC_EnableIRQ
- .text.main     0x080015b6       0x18 CMakeFiles/work1.dir/Core/Src/main.c.obj
-                0x080015b6                main
+                0x080018a2       0x1c cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.c.obj
+                0x080018a2                HAL_NVIC_EnableIRQ
+ .text.main     0x080018be       0x1c CMakeFiles/work1.dir/Core/Src/main.c.obj
+                0x080018be                main
  .text.SystemClock_Config
-                0x080015ce       0x8a CMakeFiles/work1.dir/Core/Src/main.c.obj
-                0x080015ce                SystemClock_Config
+                0x080018da       0x8a CMakeFiles/work1.dir/Core/Src/main.c.obj
+                0x080018da                SystemClock_Config
  .text.MX_USART1_UART_Init
-                0x08001658       0x54 CMakeFiles/work1.dir/Core/Src/main.c.obj
+                0x08001964       0x54 CMakeFiles/work1.dir/Core/Src/main.c.obj
  .text.MX_GPIO_Init
-                0x080016ac       0x98 CMakeFiles/work1.dir/Core/Src/main.c.obj
+                0x080019b8       0x98 CMakeFiles/work1.dir/Core/Src/main.c.obj
  .text.HAL_TIM_PeriodElapsedCallback
-                0x08001744       0x24 CMakeFiles/work1.dir/Core/Src/main.c.obj
-                0x08001744                HAL_TIM_PeriodElapsedCallback
+                0x08001a50       0x24 CMakeFiles/work1.dir/Core/Src/main.c.obj
+                0x08001a50                HAL_TIM_PeriodElapsedCallback
  .text.Error_Handler
-                0x08001768        0xc CMakeFiles/work1.dir/Core/Src/main.c.obj
-                0x08001768                Error_Handler
+                0x08001a74        0xc CMakeFiles/work1.dir/Core/Src/main.c.obj
+                0x08001a74                Error_Handler
  .text.NMI_Handler
-                0x08001774        0x8 CMakeFiles/work1.dir/Core/Src/stm32f1xx_it.c.obj
-                0x08001774                NMI_Handler
+                0x08001a80        0x8 CMakeFiles/work1.dir/Core/Src/stm32f1xx_it.c.obj
+                0x08001a80                NMI_Handler
  .text.HardFault_Handler
-                0x0800177c        0x8 CMakeFiles/work1.dir/Core/Src/stm32f1xx_it.c.obj
-                0x0800177c                HardFault_Handler
+                0x08001a88        0x8 CMakeFiles/work1.dir/Core/Src/stm32f1xx_it.c.obj
+                0x08001a88                HardFault_Handler
  .text.MemManage_Handler
-                0x08001784        0x8 CMakeFiles/work1.dir/Core/Src/stm32f1xx_it.c.obj
-                0x08001784                MemManage_Handler
+                0x08001a90        0x8 CMakeFiles/work1.dir/Core/Src/stm32f1xx_it.c.obj
+                0x08001a90                MemManage_Handler
  .text.BusFault_Handler
-                0x0800178c        0x8 CMakeFiles/work1.dir/Core/Src/stm32f1xx_it.c.obj
-                0x0800178c                BusFault_Handler
+                0x08001a98        0x8 CMakeFiles/work1.dir/Core/Src/stm32f1xx_it.c.obj
+                0x08001a98                BusFault_Handler
  .text.UsageFault_Handler
-                0x08001794        0x8 CMakeFiles/work1.dir/Core/Src/stm32f1xx_it.c.obj
-                0x08001794                UsageFault_Handler
+                0x08001aa0        0x8 CMakeFiles/work1.dir/Core/Src/stm32f1xx_it.c.obj
+                0x08001aa0                UsageFault_Handler
  .text.SVC_Handler
-                0x0800179c        0xc CMakeFiles/work1.dir/Core/Src/stm32f1xx_it.c.obj
-                0x0800179c                SVC_Handler
+                0x08001aa8        0xc CMakeFiles/work1.dir/Core/Src/stm32f1xx_it.c.obj
+                0x08001aa8                SVC_Handler
  .text.DebugMon_Handler
-                0x080017a8        0xc CMakeFiles/work1.dir/Core/Src/stm32f1xx_it.c.obj
-                0x080017a8                DebugMon_Handler
+                0x08001ab4        0xc CMakeFiles/work1.dir/Core/Src/stm32f1xx_it.c.obj
+                0x08001ab4                DebugMon_Handler
  .text.PendSV_Handler
-                0x080017b4        0xc CMakeFiles/work1.dir/Core/Src/stm32f1xx_it.c.obj
-                0x080017b4                PendSV_Handler
+                0x08001ac0        0xc CMakeFiles/work1.dir/Core/Src/stm32f1xx_it.c.obj
+                0x08001ac0                PendSV_Handler
  .text.SysTick_Handler
-                0x080017c0        0xc CMakeFiles/work1.dir/Core/Src/stm32f1xx_it.c.obj
-                0x080017c0                SysTick_Handler
+                0x08001acc        0xc CMakeFiles/work1.dir/Core/Src/stm32f1xx_it.c.obj
+                0x08001acc                SysTick_Handler
  .text.TIM4_IRQHandler
-                0x080017cc       0x14 CMakeFiles/work1.dir/Core/Src/stm32f1xx_it.c.obj
-                0x080017cc                TIM4_IRQHandler
+                0x08001ad8       0x14 CMakeFiles/work1.dir/Core/Src/stm32f1xx_it.c.obj
+                0x08001ad8                TIM4_IRQHandler
  .text.HAL_MspInit
-                0x080017e0       0x64 CMakeFiles/work1.dir/Core/Src/stm32f1xx_hal_msp.c.obj
-                0x080017e0                HAL_MspInit
+                0x08001aec       0x64 CMakeFiles/work1.dir/Core/Src/stm32f1xx_hal_msp.c.obj
+                0x08001aec                HAL_MspInit
  .text.HAL_UART_MspInit
-                0x08001844       0x98 CMakeFiles/work1.dir/Core/Src/stm32f1xx_hal_msp.c.obj
-                0x08001844                HAL_UART_MspInit
+                0x08001b50       0x98 CMakeFiles/work1.dir/Core/Src/stm32f1xx_hal_msp.c.obj
+                0x08001b50                HAL_UART_MspInit
  .text.HAL_InitTick
-                0x080018dc       0xfc CMakeFiles/work1.dir/Core/Src/stm32f1xx_hal_timebase_tim.c.obj
-                0x080018dc                HAL_InitTick
+                0x08001be8       0xfc CMakeFiles/work1.dir/Core/Src/stm32f1xx_hal_timebase_tim.c.obj
+                0x08001be8                HAL_InitTick
  .text.Reset_Handler
-                0x080019d8       0x48 CMakeFiles/work1.dir/startup_stm32f103xb.s.obj
-                0x080019d8                Reset_Handler
+                0x08001ce4       0x48 CMakeFiles/work1.dir/startup_stm32f103xb.s.obj
+                0x08001ce4                Reset_Handler
  .text.Default_Handler
-                0x08001a20        0x2 CMakeFiles/work1.dir/startup_stm32f103xb.s.obj
-                0x08001a20                RTC_Alarm_IRQHandler
-                0x08001a20                EXTI2_IRQHandler
-                0x08001a20                TIM1_CC_IRQHandler
-                0x08001a20                PVD_IRQHandler
-                0x08001a20                EXTI3_IRQHandler
-                0x08001a20                EXTI0_IRQHandler
-                0x08001a20                I2C2_EV_IRQHandler
-                0x08001a20                ADC1_2_IRQHandler
-                0x08001a20                SPI1_IRQHandler
-                0x08001a20                TAMPER_IRQHandler
-                0x08001a20                DMA1_Channel4_IRQHandler
-                0x08001a20                USART3_IRQHandler
-                0x08001a20                RTC_IRQHandler
-                0x08001a20                DMA1_Channel7_IRQHandler
-                0x08001a20                CAN1_RX1_IRQHandler
-                0x08001a20                I2C1_EV_IRQHandler
-                0x08001a20                DMA1_Channel6_IRQHandler
-                0x08001a20                TIM3_IRQHandler
-                0x08001a20                RCC_IRQHandler
-                0x08001a20                TIM1_TRG_COM_IRQHandler
-                0x08001a20                DMA1_Channel1_IRQHandler
-                0x08001a20                Default_Handler
-                0x08001a20                EXTI15_10_IRQHandler
-                0x08001a20                EXTI9_5_IRQHandler
-                0x08001a20                SPI2_IRQHandler
-                0x08001a20                DMA1_Channel5_IRQHandler
-                0x08001a20                EXTI4_IRQHandler
-                0x08001a20                USB_LP_CAN1_RX0_IRQHandler
-                0x08001a20                USB_HP_CAN1_TX_IRQHandler
-                0x08001a20                DMA1_Channel3_IRQHandler
-                0x08001a20                TIM1_UP_IRQHandler
-                0x08001a20                WWDG_IRQHandler
-                0x08001a20                TIM2_IRQHandler
-                0x08001a20                TIM1_BRK_IRQHandler
-                0x08001a20                EXTI1_IRQHandler
-                0x08001a20                USART2_IRQHandler
-                0x08001a20                I2C2_ER_IRQHandler
-                0x08001a20                DMA1_Channel2_IRQHandler
-                0x08001a20                CAN1_SCE_IRQHandler
-                0x08001a20                FLASH_IRQHandler
-                0x08001a20                USART1_IRQHandler
-                0x08001a20                I2C1_ER_IRQHandler
-                0x08001a20                USBWakeUp_IRQHandler
- .text.memset   0x08001a22       0x10 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-memset.o)
-                0x08001a22                memset
- *fill*         0x08001a32        0x2 
+                0x08001d2c        0x2 CMakeFiles/work1.dir/startup_stm32f103xb.s.obj
+                0x08001d2c                RTC_Alarm_IRQHandler
+                0x08001d2c                EXTI2_IRQHandler
+                0x08001d2c                TIM1_CC_IRQHandler
+                0x08001d2c                PVD_IRQHandler
+                0x08001d2c                EXTI3_IRQHandler
+                0x08001d2c                EXTI0_IRQHandler
+                0x08001d2c                I2C2_EV_IRQHandler
+                0x08001d2c                ADC1_2_IRQHandler
+                0x08001d2c                SPI1_IRQHandler
+                0x08001d2c                TAMPER_IRQHandler
+                0x08001d2c                DMA1_Channel4_IRQHandler
+                0x08001d2c                USART3_IRQHandler
+                0x08001d2c                RTC_IRQHandler
+                0x08001d2c                DMA1_Channel7_IRQHandler
+                0x08001d2c                CAN1_RX1_IRQHandler
+                0x08001d2c                I2C1_EV_IRQHandler
+                0x08001d2c                DMA1_Channel6_IRQHandler
+                0x08001d2c                TIM3_IRQHandler
+                0x08001d2c                RCC_IRQHandler
+                0x08001d2c                TIM1_TRG_COM_IRQHandler
+                0x08001d2c                DMA1_Channel1_IRQHandler
+                0x08001d2c                Default_Handler
+                0x08001d2c                EXTI15_10_IRQHandler
+                0x08001d2c                EXTI9_5_IRQHandler
+                0x08001d2c                SPI2_IRQHandler
+                0x08001d2c                DMA1_Channel5_IRQHandler
+                0x08001d2c                EXTI4_IRQHandler
+                0x08001d2c                USB_LP_CAN1_RX0_IRQHandler
+                0x08001d2c                USB_HP_CAN1_TX_IRQHandler
+                0x08001d2c                DMA1_Channel3_IRQHandler
+                0x08001d2c                TIM1_UP_IRQHandler
+                0x08001d2c                WWDG_IRQHandler
+                0x08001d2c                TIM2_IRQHandler
+                0x08001d2c                TIM1_BRK_IRQHandler
+                0x08001d2c                EXTI1_IRQHandler
+                0x08001d2c                USART2_IRQHandler
+                0x08001d2c                I2C2_ER_IRQHandler
+                0x08001d2c                DMA1_Channel2_IRQHandler
+                0x08001d2c                CAN1_SCE_IRQHandler
+                0x08001d2c                FLASH_IRQHandler
+                0x08001d2c                USART1_IRQHandler
+                0x08001d2c                I2C1_ER_IRQHandler
+                0x08001d2c                USBWakeUp_IRQHandler
+ .text._ZNK6Status4IsOkEv
+                0x08001d2e       0x20 CMakeFiles/work1.dir/Application/Src/app_main.cpp.obj
+                0x08001d2e                Status::IsOk() const
+ *fill*         0x08001d4e        0x2 
+ .text.AppMain  0x08001d50       0xbc CMakeFiles/work1.dir/Application/Src/app_main.cpp.obj
+                0x08001d50                AppMain
+ .text._ZN6Status7SuccessEv
+                0x08001e0c        0xe CMakeFiles/work1.dir/BSP/Src/board_f103.cpp.obj
+                0x08001e0c                Status::Success()
+ .text._ZN6Status7FailureE7ErrCode
+                0x08001e1a       0x14 CMakeFiles/work1.dir/BSP/Src/board_f103.cpp.obj
+                0x08001e1a                Status::Failure(ErrCode)
+ *fill*         0x08001e2e        0x2 
+ .text._ZN5IUartC2Ev
+                0x08001e30       0x20 CMakeFiles/work1.dir/BSP/Src/board_f103.cpp.obj
+                0x08001e30                IUart::IUart()
+                0x08001e30                IUart::IUart()
+ .text._ZN5IUartD2Ev
+                0x08001e50       0x20 CMakeFiles/work1.dir/BSP/Src/board_f103.cpp.obj
+                0x08001e50                IUart::~IUart()
+                0x08001e50                IUart::~IUart()
+ .text._ZN5IUartD0Ev
+                0x08001e70       0x20 CMakeFiles/work1.dir/BSP/Src/board_f103.cpp.obj
+                0x08001e70                IUart::~IUart()
+ .text._ZN12_GLOBAL__N_18UartF103C2EP20__UART_HandleTypeDef
+                0x08001e90       0x2c CMakeFiles/work1.dir/BSP/Src/board_f103.cpp.obj
+ .text._ZN12_GLOBAL__N_18UartF1034InitEm
+                0x08001ebc       0x18 CMakeFiles/work1.dir/BSP/Src/board_f103.cpp.obj
+ .text._ZN12_GLOBAL__N_18UartF1035WriteEPKhjm
+                0x08001ed4       0x68 CMakeFiles/work1.dir/BSP/Src/board_f103.cpp.obj
+ .text._ZN5IGpioC2Ev
+                0x08001f3c       0x20 CMakeFiles/work1.dir/BSP/Src/board_f103.cpp.obj
+                0x08001f3c                IGpio::IGpio()
+                0x08001f3c                IGpio::IGpio()
+ .text._ZN5IGpioD2Ev
+                0x08001f5c       0x20 CMakeFiles/work1.dir/BSP/Src/board_f103.cpp.obj
+                0x08001f5c                IGpio::~IGpio()
+                0x08001f5c                IGpio::~IGpio()
+ .text._ZN5IGpioD0Ev
+                0x08001f7c       0x20 CMakeFiles/work1.dir/BSP/Src/board_f103.cpp.obj
+                0x08001f7c                IGpio::~IGpio()
+ .text._ZN12_GLOBAL__N_18GpioF103C2EP12GPIO_TypeDeft
+                0x08001f9c       0x38 CMakeFiles/work1.dir/BSP/Src/board_f103.cpp.obj
+ .text._ZN12_GLOBAL__N_18GpioF1036ToggleEv
+                0x08001fd4       0x26 CMakeFiles/work1.dir/BSP/Src/board_f103.cpp.obj
+ .text._ZN12_GLOBAL__N_19DelayF1032MsEm
+                0x08001ffa       0x18 CMakeFiles/work1.dir/BSP/Src/board_f103.cpp.obj
+ *fill*         0x08002012        0x2 
+ .text._ZN6IDelayD2Ev
+                0x08002014       0x20 CMakeFiles/work1.dir/BSP/Src/board_f103.cpp.obj
+                0x08002014                IDelay::~IDelay()
+                0x08002014                IDelay::~IDelay()
+ .text._ZN6IDelayD0Ev
+                0x08002034       0x20 CMakeFiles/work1.dir/BSP/Src/board_f103.cpp.obj
+                0x08002034                IDelay::~IDelay()
+ .text._Z8GetBoardv
+                0x08002054       0x14 CMakeFiles/work1.dir/BSP/Src/board_f103.cpp.obj
+                0x08002054                GetBoard()
+ .text._ZN12_GLOBAL__N_19DelayF103D2Ev
+                0x08002068       0x24 CMakeFiles/work1.dir/BSP/Src/board_f103.cpp.obj
+ .text._ZN12_GLOBAL__N_19DelayF103D0Ev
+                0x0800208c       0x20 CMakeFiles/work1.dir/BSP/Src/board_f103.cpp.obj
+ .text._ZN12_GLOBAL__N_18GpioF103D2Ev
+                0x080020ac       0x24 CMakeFiles/work1.dir/BSP/Src/board_f103.cpp.obj
+ .text._ZN12_GLOBAL__N_18GpioF103D0Ev
+                0x080020d0       0x20 CMakeFiles/work1.dir/BSP/Src/board_f103.cpp.obj
+ .text._ZN12_GLOBAL__N_18UartF103D2Ev
+                0x080020f0       0x24 CMakeFiles/work1.dir/BSP/Src/board_f103.cpp.obj
+ .text._ZN12_GLOBAL__N_18UartF103D0Ev
+                0x08002114       0x20 CMakeFiles/work1.dir/BSP/Src/board_f103.cpp.obj
+ .text._Z41__static_initialization_and_destruction_0v
+                0x08002134       0x60 CMakeFiles/work1.dir/BSP/Src/board_f103.cpp.obj
+ .text._GLOBAL__sub_I__Z8GetBoardv
+                0x08002194        0xa CMakeFiles/work1.dir/BSP/Src/board_f103.cpp.obj
+ .text.__aeabi_atexit
+                0x0800219e        0xa D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libstdc++_nano.a(atexit_arm.o)
+                0x0800219e                __aeabi_atexit
+ .text._ZdlPvj  0x080021a8        0x4 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libstdc++_nano.a(del_ops.o)
+                0x080021a8                operator delete(void*, unsigned int)
+ .text._ZdlPv   0x080021ac        0x4 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libstdc++_nano.a(del_op.o)
+                0x080021ac                operator delete(void*)
+ .text.free     0x080021b0       0x10 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-malloc.o)
+                0x080021b0                free
+ .text.__malloc_lock
+                0x080021c0        0xc D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-mlock.o)
+                0x080021c0                __malloc_lock
+ .text.__malloc_unlock
+                0x080021cc        0xc D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-mlock.o)
+                0x080021cc                __malloc_unlock
+ .text.__cxa_atexit
+                0x080021d8       0x1c D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-cxa_atexit.o)
+                0x080021d8                __cxa_atexit
+ .text.memset   0x080021f4       0x10 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-memset.o)
+                0x080021f4                memset
  .text.__libc_init_array
-                0x08001a34       0x48 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-init.o)
-                0x08001a34                __libc_init_array
+                0x08002204       0x48 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-init.o)
+                0x08002204                __libc_init_array
+ .text.__retarget_lock_acquire_recursive
+                0x0800224c        0x2 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-lock.o)
+                0x0800224c                __retarget_lock_acquire_recursive
+ .text.__retarget_lock_release_recursive
+                0x0800224e        0x2 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-lock.o)
+                0x0800224e                __retarget_lock_release_recursive
+ .text._free_r  0x08002250       0x90 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-freer.o)
+                0x08002250                _free_r
  *(.glue_7)
- .glue_7        0x08001a7c        0x0 linker stubs
+ .glue_7        0x080022e0        0x0 linker stubs
  *(.glue_7t)
- .glue_7t       0x08001a7c        0x0 linker stubs
+ .glue_7t       0x080022e0        0x0 linker stubs
  *(.eh_frame)
- .eh_frame      0x08001a7c        0x0 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7-m/nofp/crtbegin.o
+ .eh_frame      0x080022e0        0x0 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7-m/nofp/crtbegin.o
  *(.init)
- .init          0x08001a7c        0x4 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7-m/nofp/crti.o
-                0x08001a7c                _init
- .init          0x08001a80        0x8 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7-m/nofp/crtn.o
+ .init          0x080022e0        0x4 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7-m/nofp/crti.o
+                0x080022e0                _init
+ .init          0x080022e4        0x8 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7-m/nofp/crtn.o
  *(.fini)
- .fini          0x08001a88        0x4 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7-m/nofp/crti.o
-                0x08001a88                _fini
- .fini          0x08001a8c        0x8 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7-m/nofp/crtn.o
-                0x08001a94                        . = ALIGN (0x4)
-                0x08001a94                        _etext = .
+ .fini          0x080022ec        0x4 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7-m/nofp/crti.o
+                0x080022ec                _fini
+ .fini          0x080022f0        0x8 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7-m/nofp/crtn.o
+                0x080022f8                        . = ALIGN (0x4)
+                0x080022f8                        _etext = .
 
-.vfp11_veneer   0x08001a94        0x0
- .vfp11_veneer  0x08001a94        0x0 linker stubs
+.vfp11_veneer   0x080022f8        0x0
+ .vfp11_veneer  0x080022f8        0x0 linker stubs
 
-.v4_bx          0x08001a94        0x0
- .v4_bx         0x08001a94        0x0 linker stubs
+.v4_bx          0x080022f8        0x0
+ .v4_bx         0x080022f8        0x0 linker stubs
 
-.iplt           0x08001a94        0x0
- .iplt          0x08001a94        0x0 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7-m/nofp/crtbegin.o
+.iplt           0x080022f8        0x0
+ .iplt          0x080022f8        0x0 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7-m/nofp/crtbegin.o
 
-.rodata         0x08001a94       0x2c
-                0x08001a94                        . = ALIGN (0x4)
+.rodata         0x080022f8       0xc0
+                0x080022f8                        . = ALIGN (0x4)
  *(.rodata)
  *(.rodata*)
  .rodata.AHBPrescTable
-                0x08001a94       0x10 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32f1xx.c.obj
-                0x08001a94                AHBPrescTable
+                0x080022f8       0x10 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32f1xx.c.obj
+                0x080022f8                AHBPrescTable
  .rodata.APBPrescTable
-                0x08001aa4        0x8 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32f1xx.c.obj
-                0x08001aa4                APBPrescTable
+                0x08002308        0x8 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32f1xx.c.obj
+                0x08002308                APBPrescTable
  .rodata.aPLLMULFactorTable.1
-                0x08001aac       0x10 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.c.obj
+                0x08002310       0x10 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.c.obj
  .rodata.aPredivFactorTable.0
-                0x08001abc        0x2 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.c.obj
-                0x08001ac0                        . = ALIGN (0x4)
- *fill*         0x08001abe        0x2 
+                0x08002320        0x2 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.c.obj
+ *fill*         0x08002322        0x2 
+ .rodata._ZN12_GLOBAL__N_1L6kHelloE
+                0x08002324       0x12 CMakeFiles/work1.dir/Application/Src/app_main.cpp.obj
+ *fill*         0x08002336        0x2 
+ .rodata._ZTVN12_GLOBAL__N_19DelayF103E
+                0x08002338       0x14 CMakeFiles/work1.dir/BSP/Src/board_f103.cpp.obj
+ .rodata._ZTVN12_GLOBAL__N_18GpioF103E
+                0x0800234c       0x14 CMakeFiles/work1.dir/BSP/Src/board_f103.cpp.obj
+ .rodata._ZTVN12_GLOBAL__N_18UartF103E
+                0x08002360       0x18 CMakeFiles/work1.dir/BSP/Src/board_f103.cpp.obj
+ .rodata._ZTV5IUart
+                0x08002378       0x18 CMakeFiles/work1.dir/BSP/Src/board_f103.cpp.obj
+                0x08002378                vtable for IUart
+ .rodata._ZTV5IGpio
+                0x08002390       0x14 CMakeFiles/work1.dir/BSP/Src/board_f103.cpp.obj
+                0x08002390                vtable for IGpio
+ .rodata._ZTV6IDelay
+                0x080023a4       0x14 CMakeFiles/work1.dir/BSP/Src/board_f103.cpp.obj
+                0x080023a4                vtable for IDelay
+                0x080023b8                        . = ALIGN (0x4)
 
-.ARM.extab      0x08001ac0        0x0
-                0x08001ac0                        . = ALIGN (0x4)
+.ARM.extab      0x080023b8        0x0
+                0x080023b8                        . = ALIGN (0x4)
  *(.ARM.extab* .gnu.linkonce.armextab.*)
-                0x08001ac0                        . = ALIGN (0x4)
+                0x080023b8                        . = ALIGN (0x4)
 
-.ARM            0x08001ac0        0x0
-                0x08001ac0                        . = ALIGN (0x4)
-                0x08001ac0                        __exidx_start = .
+.ARM            0x080023b8        0x0
+                0x080023b8                        . = ALIGN (0x4)
+                0x080023b8                        __exidx_start = .
  *(.ARM.exidx*)
-                0x08001ac0                        __exidx_end = .
-                0x08001ac0                        . = ALIGN (0x4)
+                0x080023b8                        __exidx_end = .
+                0x080023b8                        . = ALIGN (0x4)
 
-.preinit_array  0x08001ac0        0x0
-                0x08001ac0                        . = ALIGN (0x4)
-                0x08001ac0                        PROVIDE (__preinit_array_start = .)
+.preinit_array  0x080023b8        0x0
+                0x080023b8                        . = ALIGN (0x4)
+                0x080023b8                        PROVIDE (__preinit_array_start = .)
  *(.preinit_array*)
-                0x08001ac0                        PROVIDE (__preinit_array_end = .)
-                0x08001ac0                        . = ALIGN (0x4)
+                0x080023b8                        PROVIDE (__preinit_array_end = .)
+                0x080023b8                        . = ALIGN (0x4)
 
-.init_array     0x08001ac0        0x4
-                0x08001ac0                        . = ALIGN (0x4)
-                0x08001ac0                        PROVIDE (__init_array_start = .)
+.init_array     0x080023b8        0x8
+                0x080023b8                        . = ALIGN (0x4)
+                0x080023b8                        PROVIDE (__init_array_start = .)
  *(SORT_BY_NAME(.init_array.*))
  *(.init_array*)
- .init_array    0x08001ac0        0x4 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7-m/nofp/crtbegin.o
-                0x08001ac4                        PROVIDE (__init_array_end = .)
-                0x08001ac4                        . = ALIGN (0x4)
+ .init_array    0x080023b8        0x4 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7-m/nofp/crtbegin.o
+ .init_array    0x080023bc        0x4 CMakeFiles/work1.dir/BSP/Src/board_f103.cpp.obj
+                0x080023c0                        PROVIDE (__init_array_end = .)
+                0x080023c0                        . = ALIGN (0x4)
 
-.fini_array     0x08001ac4        0x4
-                0x08001ac4                        . = ALIGN (0x4)
+.fini_array     0x080023c0        0x4
+                0x080023c0                        . = ALIGN (0x4)
                 [!provide]                        PROVIDE (__fini_array_start = .)
  *(SORT_BY_NAME(.fini_array.*))
  *(.fini_array*)
- .fini_array    0x08001ac4        0x4 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7-m/nofp/crtbegin.o
+ .fini_array    0x080023c0        0x4 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7-m/nofp/crtbegin.o
                 [!provide]                        PROVIDE (__fini_array_end = .)
-                0x08001ac8                        . = ALIGN (0x4)
-                0x08001ac8                        _sidata = LOADADDR (.data)
+                0x080023c4                        . = ALIGN (0x4)
+                0x080023c4                        _sidata = LOADADDR (.data)
 
-.rel.dyn        0x08001ac8        0x0
- .rel.iplt      0x08001ac8        0x0 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7-m/nofp/crtbegin.o
+.rel.dyn        0x080023c4        0x0
+ .rel.iplt      0x080023c4        0x0 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7-m/nofp/crtbegin.o
 
-.data           0x20000000        0xc load address 0x08001ac8
+.data           0x20000000       0x70 load address 0x080023c4
                 0x20000000                        . = ALIGN (0x4)
                 0x20000000                        _sdata = .
  *(.data)
  *(.data*)
+ .data.__dso_handle
+                0x20000000        0x4 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7-m/nofp/crtbegin.o
+                0x20000000                __dso_handle
  .data.SystemCoreClock
-                0x20000000        0x4 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32f1xx.c.obj
-                0x20000000                SystemCoreClock
+                0x20000004        0x4 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32f1xx.c.obj
+                0x20000004                SystemCoreClock
  .data.uwTickPrio
-                0x20000004        0x4 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal.c.obj
-                0x20000004                uwTickPrio
+                0x20000008        0x4 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal.c.obj
+                0x20000008                uwTickPrio
  .data.uwTickFreq
-                0x20000008        0x1 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal.c.obj
-                0x20000008                uwTickFreq
+                0x2000000c        0x1 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal.c.obj
+                0x2000000c                uwTickFreq
+ *fill*         0x2000000d        0x3 
+ .data._ZN12_GLOBAL__N_17g_delayE
+                0x20000010        0x4 CMakeFiles/work1.dir/BSP/Src/board_f103.cpp.obj
+ .data._ZN12_GLOBAL__N_17g_boardE
+                0x20000014        0xc CMakeFiles/work1.dir/BSP/Src/board_f103.cpp.obj
+ .data._impure_ptr
+                0x20000020        0x4 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-impure.o)
+                0x20000020                _impure_ptr
+ .data._impure_data
+                0x20000024       0x4c D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-impure.o)
+                0x20000024                _impure_data
  *(.RamFunc)
  *(.RamFunc*)
-                0x2000000c                        . = ALIGN (0x4)
- *fill*         0x20000009        0x3 
+                0x20000070                        . = ALIGN (0x4)
 
 .tm_clone_table
-                0x2000000c        0x0 load address 0x08001ad4
+                0x20000070        0x0 load address 0x08002434
  .tm_clone_table
-                0x2000000c        0x0 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7-m/nofp/crtbegin.o
+                0x20000070        0x0 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7-m/nofp/crtbegin.o
  .tm_clone_table
-                0x2000000c        0x0 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7-m/nofp/crtend.o
+                0x20000070        0x0 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7-m/nofp/crtend.o
 
-.igot.plt       0x2000000c        0x0 load address 0x08001ad4
- .igot.plt      0x2000000c        0x0 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7-m/nofp/crtbegin.o
+.igot.plt       0x20000070        0x0 load address 0x08002434
+ .igot.plt      0x20000070        0x0 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7-m/nofp/crtbegin.o
 
-.tdata          0x2000000c        0x0 load address 0x08001ad4
+.tdata          0x20000070        0x0 load address 0x08002434
  *(.tdata .tdata.* .gnu.linkonce.td.*)
-                0x2000000c                        . = ALIGN (0x4)
-                0x2000000c                        _edata = .
+                0x20000070                        . = ALIGN (0x4)
+                0x20000070                        _edata = .
                 [!provide]                        PROVIDE (__data_end = .)
                 [!provide]                        PROVIDE (__tdata_end = .)
                 [!provide]                        PROVIDE (__tdata_start = ADDR (.tdata))
@@ -3061,11 +3327,11 @@ LOAD D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7-m/nofp/cr
                 [!provide]                        PROVIDE (__data_source_end = __tdata_source_end)
                 [!provide]                        PROVIDE (__data_source_size = (__data_source_end - __data_source))
 
-.tbss           0x2000000c        0x0 load address 0x08001ad4
-                0x2000000c                        _sbss = .
-                0x2000000c                        __bss_start__ = _sbss
+.tbss           0x20000070        0x0 load address 0x08002434
+                0x20000070                        _sbss = .
+                0x20000070                        __bss_start__ = _sbss
  *(.tbss .tbss.*)
-                0x2000000c                        . = ALIGN (0x4)
+                0x20000070                        . = ALIGN (0x4)
                 [!provide]                        PROVIDE (__tbss_end = .)
                 [!provide]                        PROVIDE (__tbss_start = ADDR (.tbss))
                 [!provide]                        PROVIDE (__tbss_size = (__tbss_end - __tbss_start))
@@ -3078,39 +3344,52 @@ LOAD D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7-m/nofp/cr
                 [!provide]                        PROVIDE (__arm32_tls_tcb_offset = MAX (0x8, __tls_align))
                 [!provide]                        PROVIDE (__arm64_tls_tcb_offset = MAX (0x10, __tls_align))
 
-.bss            0x2000000c       0xb0 load address 0x08001ad4
+.bss            0x20000070      0x204 load address 0x08002434
  *(.bss)
  *(.bss*)
  .bss.completed.1
-                0x2000000c        0x1 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7-m/nofp/crtbegin.o
- *fill*         0x2000000d        0x3 
- .bss.object.0  0x20000010       0x18 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7-m/nofp/crtbegin.o
- .bss.uwTick    0x20000028        0x4 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal.c.obj
-                0x20000028                uwTick
- .bss.huart1    0x2000002c       0x48 CMakeFiles/work1.dir/Core/Src/main.c.obj
-                0x2000002c                huart1
- .bss.htim4     0x20000074       0x48 CMakeFiles/work1.dir/Core/Src/stm32f1xx_hal_timebase_tim.c.obj
-                0x20000074                htim4
+                0x20000070        0x1 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7-m/nofp/crtbegin.o
+ *fill*         0x20000071        0x3 
+ .bss.object.0  0x20000074       0x18 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7-m/nofp/crtbegin.o
+ .bss.uwTick    0x2000008c        0x4 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal.c.obj
+                0x2000008c                uwTick
+ .bss.huart1    0x20000090       0x48 CMakeFiles/work1.dir/Core/Src/main.c.obj
+                0x20000090                huart1
+ .bss.htim4     0x200000d8       0x48 CMakeFiles/work1.dir/Core/Src/stm32f1xx_hal_timebase_tim.c.obj
+                0x200000d8                htim4
+ .bss._ZN12_GLOBAL__N_16g_uartE
+                0x20000120        0x8 CMakeFiles/work1.dir/BSP/Src/board_f103.cpp.obj
+ .bss._ZN12_GLOBAL__N_15g_ledE
+                0x20000128        0xc CMakeFiles/work1.dir/BSP/Src/board_f103.cpp.obj
+ .bss.__malloc_free_list
+                0x20000134        0x4 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-mallocr.o)
+                0x20000134                __malloc_free_list
+ .bss.__sf      0x20000138      0x138 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-findfp.o)
+                0x20000138                __sf
+ .bss.__lock___malloc_recursive_mutex
+                0x20000270        0x1 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-lock.o)
+                0x20000270                __lock___malloc_recursive_mutex
  *(COMMON)
-                0x200000bc                        . = ALIGN (0x4)
-                0x200000bc                        _ebss = .
-                0x200000bc                        __bss_end__ = _ebss
+                0x20000274                        . = ALIGN (0x4)
+ *fill*         0x20000271        0x3 
+                0x20000274                        _ebss = .
+                0x20000274                        __bss_end__ = _ebss
                 [!provide]                        PROVIDE (__bss_end = .)
                 [!provide]                        PROVIDE (__non_tls_bss_start = ADDR (.bss))
                 [!provide]                        PROVIDE (__bss_start = __tbss_start)
                 [!provide]                        PROVIDE (__bss_size = (__bss_end - __bss_start))
 
 ._user_heap_stack
-                0x200000bc      0x604 load address 0x08001ad4
-                0x200000c0                        . = ALIGN (0x8)
- *fill*         0x200000bc        0x4 
+                0x20000274      0x604 load address 0x08002434
+                0x20000278                        . = ALIGN (0x8)
+ *fill*         0x20000274        0x4 
                 [!provide]                        PROVIDE (end = .)
-                0x200000c0                        PROVIDE (_end = .)
-                0x200002c0                        . = (. + _Min_Heap_Size)
- *fill*         0x200000c0      0x200 
-                0x200006c0                        . = (. + _Min_Stack_Size)
- *fill*         0x200002c0      0x400 
-                0x200006c0                        . = ALIGN (0x8)
+                0x20000278                        PROVIDE (_end = .)
+                0x20000478                        . = (. + _Min_Heap_Size)
+ *fill*         0x20000278      0x200 
+                0x20000878                        . = (. + _Min_Stack_Size)
+ *fill*         0x20000478      0x400 
+                0x20000878                        . = ALIGN (0x8)
 
 /DISCARD/
  libc.a:*(*)
@@ -3152,13 +3431,39 @@ LOAD linker stubs
  .ARM.attributes
                 0x00000266       0x21 CMakeFiles/work1.dir/startup_stm32f103xb.s.obj
  .ARM.attributes
-                0x00000287       0x2d D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-memset.o)
+                0x00000287       0x2d CMakeFiles/work1.dir/Application/Src/app_main.cpp.obj
  .ARM.attributes
-                0x000002b4       0x2d D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-init.o)
+                0x000002b4       0x2d CMakeFiles/work1.dir/BSP/Src/board_f103.cpp.obj
  .ARM.attributes
-                0x000002e1       0x2d D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7-m/nofp/crtend.o
+                0x000002e1       0x2d D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libstdc++_nano.a(atexit_arm.o)
  .ARM.attributes
-                0x0000030e       0x1d D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7-m/nofp/crtn.o
+                0x0000030e       0x2d D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libstdc++_nano.a(del_ops.o)
+ .ARM.attributes
+                0x0000033b       0x2d D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libstdc++_nano.a(del_op.o)
+ .ARM.attributes
+                0x00000368       0x2d D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-malloc.o)
+ .ARM.attributes
+                0x00000395       0x2d D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-mallocr.o)
+ .ARM.attributes
+                0x000003c2       0x2d D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-mlock.o)
+ .ARM.attributes
+                0x000003ef       0x2d D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-cxa_atexit.o)
+ .ARM.attributes
+                0x0000041c       0x2d D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-findfp.o)
+ .ARM.attributes
+                0x00000449       0x2d D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-memset.o)
+ .ARM.attributes
+                0x00000476       0x2d D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-impure.o)
+ .ARM.attributes
+                0x000004a3       0x2d D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-init.o)
+ .ARM.attributes
+                0x000004d0       0x2d D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-lock.o)
+ .ARM.attributes
+                0x000004fd       0x2d D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-freer.o)
+ .ARM.attributes
+                0x0000052a       0x2d D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7-m/nofp/crtend.o
+ .ARM.attributes
+                0x00000557       0x1d D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7-m/nofp/crtn.o
 
 .comment        0x00000000       0x46
  .comment       0x00000000       0x46 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32f1xx.c.obj
@@ -3174,8 +3479,10 @@ LOAD linker stubs
  .comment       0x00000046       0x47 CMakeFiles/work1.dir/Core/Src/stm32f1xx_it.c.obj
  .comment       0x00000046       0x47 CMakeFiles/work1.dir/Core/Src/stm32f1xx_hal_msp.c.obj
  .comment       0x00000046       0x47 CMakeFiles/work1.dir/Core/Src/stm32f1xx_hal_timebase_tim.c.obj
+ .comment       0x00000046       0x47 CMakeFiles/work1.dir/Application/Src/app_main.cpp.obj
+ .comment       0x00000046       0x47 CMakeFiles/work1.dir/BSP/Src/board_f103.cpp.obj
 
-.debug_info     0x00000000     0xb360
+.debug_info     0x00000000     0xce47
  .debug_info    0x00000000      0x222 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32f1xx.c.obj
  .debug_info    0x00000222     0x2959 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim.c.obj
  .debug_info    0x00002b7b     0x149b cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim_ex.c.obj
@@ -3184,13 +3491,15 @@ LOAD linker stubs
  .debug_info    0x00007607      0x7d5 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.c.obj
  .debug_info    0x00007ddc      0x5ab cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio.c.obj
  .debug_info    0x00008387      0xa87 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.c.obj
- .debug_info    0x00008e0e      0xce8 CMakeFiles/work1.dir/Core/Src/main.c.obj
- .debug_info    0x00009af6      0x69a CMakeFiles/work1.dir/Core/Src/stm32f1xx_it.c.obj
- .debug_info    0x0000a190      0x7f8 CMakeFiles/work1.dir/Core/Src/stm32f1xx_hal_msp.c.obj
- .debug_info    0x0000a988      0x9a8 CMakeFiles/work1.dir/Core/Src/stm32f1xx_hal_timebase_tim.c.obj
- .debug_info    0x0000b330       0x30 CMakeFiles/work1.dir/startup_stm32f103xb.s.obj
+ .debug_info    0x00008e0e      0xcf0 CMakeFiles/work1.dir/Core/Src/main.c.obj
+ .debug_info    0x00009afe      0x69a CMakeFiles/work1.dir/Core/Src/stm32f1xx_it.c.obj
+ .debug_info    0x0000a198      0x7f8 CMakeFiles/work1.dir/Core/Src/stm32f1xx_hal_msp.c.obj
+ .debug_info    0x0000a990      0x9a8 CMakeFiles/work1.dir/Core/Src/stm32f1xx_hal_timebase_tim.c.obj
+ .debug_info    0x0000b338       0x30 CMakeFiles/work1.dir/startup_stm32f103xb.s.obj
+ .debug_info    0x0000b368      0x58c CMakeFiles/work1.dir/Application/Src/app_main.cpp.obj
+ .debug_info    0x0000b8f4     0x1553 CMakeFiles/work1.dir/BSP/Src/board_f103.cpp.obj
 
-.debug_abbrev   0x00000000     0x1a62
+.debug_abbrev   0x00000000     0x21a7
  .debug_abbrev  0x00000000      0x13f cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32f1xx.c.obj
  .debug_abbrev  0x0000013f      0x277 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim.c.obj
  .debug_abbrev  0x000003b6      0x282 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim_ex.c.obj
@@ -3199,13 +3508,15 @@ LOAD linker stubs
  .debug_abbrev  0x00000b31      0x2b3 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.c.obj
  .debug_abbrev  0x00000de4      0x1ca cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio.c.obj
  .debug_abbrev  0x00000fae      0x2f8 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.c.obj
- .debug_abbrev  0x000012a6      0x27e CMakeFiles/work1.dir/Core/Src/main.c.obj
- .debug_abbrev  0x00001524      0x17c CMakeFiles/work1.dir/Core/Src/stm32f1xx_it.c.obj
- .debug_abbrev  0x000016a0      0x1ab CMakeFiles/work1.dir/Core/Src/stm32f1xx_hal_msp.c.obj
- .debug_abbrev  0x0000184b      0x1f3 CMakeFiles/work1.dir/Core/Src/stm32f1xx_hal_timebase_tim.c.obj
- .debug_abbrev  0x00001a3e       0x24 CMakeFiles/work1.dir/startup_stm32f103xb.s.obj
+ .debug_abbrev  0x000012a6      0x291 CMakeFiles/work1.dir/Core/Src/main.c.obj
+ .debug_abbrev  0x00001537      0x17c CMakeFiles/work1.dir/Core/Src/stm32f1xx_it.c.obj
+ .debug_abbrev  0x000016b3      0x1ab CMakeFiles/work1.dir/Core/Src/stm32f1xx_hal_msp.c.obj
+ .debug_abbrev  0x0000185e      0x1f3 CMakeFiles/work1.dir/Core/Src/stm32f1xx_hal_timebase_tim.c.obj
+ .debug_abbrev  0x00001a51       0x24 CMakeFiles/work1.dir/startup_stm32f103xb.s.obj
+ .debug_abbrev  0x00001a75      0x1f8 CMakeFiles/work1.dir/Application/Src/app_main.cpp.obj
+ .debug_abbrev  0x00001c6d      0x53a CMakeFiles/work1.dir/BSP/Src/board_f103.cpp.obj
 
-.debug_aranges  0x00000000      0xb68
+.debug_aranges  0x00000000      0xc70
  .debug_aranges
                 0x00000000       0x28 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32f1xx.c.obj
  .debug_aranges
@@ -3232,9 +3543,13 @@ LOAD linker stubs
                 0x00000b10       0x30 CMakeFiles/work1.dir/Core/Src/stm32f1xx_hal_timebase_tim.c.obj
  .debug_aranges
                 0x00000b40       0x28 CMakeFiles/work1.dir/startup_stm32f103xb.s.obj
+ .debug_aranges
+                0x00000b68       0x28 CMakeFiles/work1.dir/Application/Src/app_main.cpp.obj
+ .debug_aranges
+                0x00000b90       0xe0 CMakeFiles/work1.dir/BSP/Src/board_f103.cpp.obj
 
 .debug_rnglists
-                0x00000000      0x8f3
+                0x00000000      0x9b0
  .debug_rnglists
                 0x00000000       0x1a cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32f1xx.c.obj
  .debug_rnglists
@@ -3261,8 +3576,12 @@ LOAD linker stubs
                 0x000008ba       0x20 CMakeFiles/work1.dir/Core/Src/stm32f1xx_hal_timebase_tim.c.obj
  .debug_rnglists
                 0x000008da       0x19 CMakeFiles/work1.dir/startup_stm32f103xb.s.obj
+ .debug_rnglists
+                0x000008f3       0x1a CMakeFiles/work1.dir/Application/Src/app_main.cpp.obj
+ .debug_rnglists
+                0x0000090d       0xa3 CMakeFiles/work1.dir/BSP/Src/board_f103.cpp.obj
 
-.debug_macro    0x00000000    0x16c65
+.debug_macro    0x00000000    0x19994
  .debug_macro   0x00000000      0x1a3 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32f1xx.c.obj
  .debug_macro   0x000001a3      0xacc cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32f1xx.c.obj
  .debug_macro   0x00000c6f       0x2e cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32f1xx.c.obj
@@ -3311,8 +3630,21 @@ LOAD linker stubs
  .debug_macro   0x0001675e      0x1b7 CMakeFiles/work1.dir/Core/Src/stm32f1xx_it.c.obj
  .debug_macro   0x00016915      0x1ad CMakeFiles/work1.dir/Core/Src/stm32f1xx_hal_msp.c.obj
  .debug_macro   0x00016ac2      0x1a3 CMakeFiles/work1.dir/Core/Src/stm32f1xx_hal_timebase_tim.c.obj
+ .debug_macro   0x00016c65       0xdd CMakeFiles/work1.dir/Application/Src/app_main.cpp.obj
+ .debug_macro   0x00016d42      0xc10 CMakeFiles/work1.dir/Application/Src/app_main.cpp.obj
+ .debug_macro   0x00017952      0x1f2 CMakeFiles/work1.dir/Application/Src/app_main.cpp.obj
+ .debug_macro   0x00017b44       0x10 CMakeFiles/work1.dir/Application/Src/app_main.cpp.obj
+ .debug_macro   0x00017b54       0xc1 CMakeFiles/work1.dir/Application/Src/app_main.cpp.obj
+ .debug_macro   0x00017c15       0xed CMakeFiles/work1.dir/Application/Src/app_main.cpp.obj
+ .debug_macro   0x00017d02      0x45d CMakeFiles/work1.dir/Application/Src/app_main.cpp.obj
+ .debug_macro   0x0001815f       0x1c CMakeFiles/work1.dir/Application/Src/app_main.cpp.obj
+ .debug_macro   0x0001817b       0x28 CMakeFiles/work1.dir/Application/Src/app_main.cpp.obj
+ .debug_macro   0x000181a3      0x197 CMakeFiles/work1.dir/Application/Src/app_main.cpp.obj
+ .debug_macro   0x0001833a      0x719 CMakeFiles/work1.dir/Application/Src/app_main.cpp.obj
+ .debug_macro   0x00018a53      0x21e CMakeFiles/work1.dir/BSP/Src/board_f103.cpp.obj
+ .debug_macro   0x00018c71      0xd23 CMakeFiles/work1.dir/BSP/Src/board_f103.cpp.obj
 
-.debug_line     0x00000000     0xaa7d
+.debug_line     0x00000000     0xb7d6
  .debug_line    0x00000000      0x534 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32f1xx.c.obj
  .debug_line    0x00000534     0x3253 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim.c.obj
  .debug_line    0x00003787     0x1629 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim_ex.c.obj
@@ -3321,29 +3653,33 @@ LOAD linker stubs
  .debug_line    0x00007796      0xc1e cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.c.obj
  .debug_line    0x000083b4      0x7c2 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio.c.obj
  .debug_line    0x00008b76      0x92f cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.c.obj
- .debug_line    0x000094a5      0x5ac CMakeFiles/work1.dir/Core/Src/main.c.obj
- .debug_line    0x00009a51      0x577 CMakeFiles/work1.dir/Core/Src/stm32f1xx_it.c.obj
- .debug_line    0x00009fc8      0x509 CMakeFiles/work1.dir/Core/Src/stm32f1xx_hal_msp.c.obj
- .debug_line    0x0000a4d1      0x534 CMakeFiles/work1.dir/Core/Src/stm32f1xx_hal_timebase_tim.c.obj
- .debug_line    0x0000aa05       0x78 CMakeFiles/work1.dir/startup_stm32f103xb.s.obj
+ .debug_line    0x000094a5      0x5ad CMakeFiles/work1.dir/Core/Src/main.c.obj
+ .debug_line    0x00009a52      0x577 CMakeFiles/work1.dir/Core/Src/stm32f1xx_it.c.obj
+ .debug_line    0x00009fc9      0x509 CMakeFiles/work1.dir/Core/Src/stm32f1xx_hal_msp.c.obj
+ .debug_line    0x0000a4d2      0x534 CMakeFiles/work1.dir/Core/Src/stm32f1xx_hal_timebase_tim.c.obj
+ .debug_line    0x0000aa06       0x78 CMakeFiles/work1.dir/startup_stm32f103xb.s.obj
+ .debug_line    0x0000aa7e      0x435 CMakeFiles/work1.dir/Application/Src/app_main.cpp.obj
+ .debug_line    0x0000aeb3      0x923 CMakeFiles/work1.dir/BSP/Src/board_f103.cpp.obj
 
-.debug_str      0x00000000    0x86761
- .debug_str     0x00000000    0x86761 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32f1xx.c.obj
-                              0x83780 (size before relaxing)
- .debug_str     0x00086761    0x84bb1 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim.c.obj
- .debug_str     0x00086761    0x843bd cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim_ex.c.obj
- .debug_str     0x00086761    0x84220 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_uart.c.obj
- .debug_str     0x00086761    0x83eb3 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal.c.obj
- .debug_str     0x00086761    0x83baf cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.c.obj
- .debug_str     0x00086761    0x83b06 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio.c.obj
- .debug_str     0x00086761    0x83dff cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.c.obj
- .debug_str     0x00086761    0x84082 CMakeFiles/work1.dir/Core/Src/main.c.obj
- .debug_str     0x00086761    0x83c4f CMakeFiles/work1.dir/Core/Src/stm32f1xx_it.c.obj
- .debug_str     0x00086761    0x83bda CMakeFiles/work1.dir/Core/Src/stm32f1xx_hal_msp.c.obj
- .debug_str     0x00086761    0x84048 CMakeFiles/work1.dir/Core/Src/stm32f1xx_hal_timebase_tim.c.obj
- .debug_str     0x00086761       0x5c CMakeFiles/work1.dir/startup_stm32f103xb.s.obj
+.debug_str      0x00000000    0x8bbcd
+ .debug_str     0x00000000    0x8bbcd cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32f1xx.c.obj
+                              0x83772 (size before relaxing)
+ .debug_str     0x0008bbcd    0x84ba3 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim.c.obj
+ .debug_str     0x0008bbcd    0x843af cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim_ex.c.obj
+ .debug_str     0x0008bbcd    0x84212 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_uart.c.obj
+ .debug_str     0x0008bbcd    0x83ea5 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal.c.obj
+ .debug_str     0x0008bbcd    0x83ba1 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.c.obj
+ .debug_str     0x0008bbcd    0x83af8 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio.c.obj
+ .debug_str     0x0008bbcd    0x83df1 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.c.obj
+ .debug_str     0x0008bbcd    0x8407c CMakeFiles/work1.dir/Core/Src/main.c.obj
+ .debug_str     0x0008bbcd    0x83c41 CMakeFiles/work1.dir/Core/Src/stm32f1xx_it.c.obj
+ .debug_str     0x0008bbcd    0x83bcc CMakeFiles/work1.dir/Core/Src/stm32f1xx_hal_msp.c.obj
+ .debug_str     0x0008bbcd    0x8403a CMakeFiles/work1.dir/Core/Src/stm32f1xx_hal_timebase_tim.c.obj
+ .debug_str     0x0008bbcd       0x5c CMakeFiles/work1.dir/startup_stm32f103xb.s.obj
+ .debug_str     0x0008bbcd     0x91f7 CMakeFiles/work1.dir/Application/Src/app_main.cpp.obj
+ .debug_str     0x0008bbcd    0x8908e CMakeFiles/work1.dir/BSP/Src/board_f103.cpp.obj
 
-.debug_frame    0x00000000     0x2f7c
+.debug_frame    0x00000000     0x36cc
  .debug_frame   0x00000000       0x58 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32f1xx.c.obj
  .debug_frame   0x00000058     0x11b8 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim.c.obj
  .debug_frame   0x00001210      0x638 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim_ex.c.obj
@@ -3356,8 +3692,20 @@ LOAD linker stubs
  .debug_frame   0x00002d18      0x124 CMakeFiles/work1.dir/Core/Src/stm32f1xx_it.c.obj
  .debug_frame   0x00002e3c       0x80 CMakeFiles/work1.dir/Core/Src/stm32f1xx_hal_msp.c.obj
  .debug_frame   0x00002ebc       0x74 CMakeFiles/work1.dir/Core/Src/stm32f1xx_hal_timebase_tim.c.obj
- .debug_frame   0x00002f30       0x20 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-memset.o)
- .debug_frame   0x00002f50       0x2c D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-init.o)
+ .debug_frame   0x00002f30       0x58 CMakeFiles/work1.dir/Application/Src/app_main.cpp.obj
+ .debug_frame   0x00002f88      0x394 CMakeFiles/work1.dir/BSP/Src/board_f103.cpp.obj
+ .debug_frame   0x0000331c       0x20 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libstdc++_nano.a(atexit_arm.o)
+ .debug_frame   0x0000333c       0x20 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libstdc++_nano.a(del_ops.o)
+ .debug_frame   0x0000335c       0x20 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libstdc++_nano.a(del_op.o)
+ .debug_frame   0x0000337c       0x30 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-malloc.o)
+ .debug_frame   0x000033ac       0x50 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-mallocr.o)
+ .debug_frame   0x000033fc       0x30 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-mlock.o)
+ .debug_frame   0x0000342c       0x28 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-cxa_atexit.o)
+ .debug_frame   0x00003454      0x144 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-findfp.o)
+ .debug_frame   0x00003598       0x20 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-memset.o)
+ .debug_frame   0x000035b8       0x2c D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-init.o)
+ .debug_frame   0x000035e4       0xb0 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-lock.o)
+ .debug_frame   0x00003694       0x38 D:/Arm GNU/14.3 rel1/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-freer.o)
 
 .debug_line_str
                 0x00000000       0x40

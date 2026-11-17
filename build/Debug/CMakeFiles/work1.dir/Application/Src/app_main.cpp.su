@@ -1,0 +1,2 @@
+D:/STM32/work1/Core/Inc/error.hpp:16:10:bool Status::IsOk() const	16	static
+D:/STM32/work1/Application/Src/app_main.cpp:10:17:void AppMain()	24	static
