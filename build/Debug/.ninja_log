@@ -21,6 +21,6 @@
 313	567	8166302670417750	cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_pwr.c.obj	6604f82aad717c7e
 365	595	8166302670940291	cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_exti.c.obj	1892bddde0c489d9
 348	589	8166302670762661	cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_flash_ex.c.obj	adced0b84aa250a2
-595	778	8166302673230434	work1.elf	64ccf0281e9847f6
-103	396	8166302668321723	CMakeFiles/work1.dir/Application/Src/app_main.cpp.obj	b1072f82e1b6dc78
+115	270	8166305732046607	work1.elf	64ccf0281e9847f6
+3	114	8166305730928176	CMakeFiles/work1.dir/Application/Src/app_main.cpp.obj	b1072f82e1b6dc78
 119	397	8166302668478921	CMakeFiles/work1.dir/BSP/Src/board_f103.cpp.obj	fcfceec2bec4cd63

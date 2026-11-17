@@ -1,2 +1,13 @@
 D:/STM32/work1/Core/Inc/error.hpp:16:10:bool Status::IsOk() const	16	static
-D:/STM32/work1/Application/Src/app_main.cpp:10:17:void AppMain()	24	static
+D:/STM32/work1/Core/Inc/error.hpp:28:20:const char* ToString(ErrCode)	16	static
+D:/STM32/work1/Core/Inc/log.hpp:18:20:const char* ToString(LogLevel)	16	static
+D:/STM32/work1/Core/Inc/log.hpp:36:17:static void Log::SetSink(ILogSink*)	16	static
+D:/STM32/work1/Core/Inc/log.hpp:40:17:)	136	static
+D:/STM32/work1/Core/Inc/log.hpp:28:7:constexpr ILogSink::ILogSink()	16	static
+D:/STM32/work1/Core/Inc/log.hpp:30:13:ILogSink::~ILogSink()	16	static
+D:/STM32/work1/Core/Inc/log.hpp:30:13:virtual ILogSink::~ILogSink()	16	static
+D:/STM32/work1/Application/Src/app_main.cpp:13:5:{anonymous}::UartSink::UartSink(IUart&)	16	static
+D:/STM32/work1/Application/Src/app_main.cpp:15:10:virtual void {anonymous}::UartSink::Write(const char*, size_t)	32	static
+D:/STM32/work1/Application/Src/app_main.cpp:11:7:{anonymous}::UartSink::~UartSink()	16	static
+D:/STM32/work1/Application/Src/app_main.cpp:11:7:virtual {anonymous}::UartSink::~UartSink()	16	static
+D:/STM32/work1/Application/Src/app_main.cpp:25:17:void AppMain()	24	static
