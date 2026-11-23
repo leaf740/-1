@@ -1,5 +1,5 @@
-D:/STM32/work1/Core/Inc/error.hpp:16:10:bool Status::IsOk() const	16	static
-D:/STM32/work1/Core/Inc/error.hpp:28:20:const char* ToString(ErrCode)	16	static
+D:/STM32/work1/Core/Inc/error.hpp:19:10:bool Status::IsOk() const	16	static
+D:/STM32/work1/Core/Inc/error.hpp:31:20:const char* ToString(ErrCode)	16	static
 D:/STM32/work1/Core/Inc/log.hpp:18:20:const char* ToString(LogLevel)	16	static
 D:/STM32/work1/Core/Inc/log.hpp:36:17:static void Log::SetSink(ILogSink*)	16	static
 D:/STM32/work1/Core/Inc/log.hpp:40:17:)	136	static

@@ -7,7 +7,7 @@
 				{
 					"directoryIndex" : 1,
 					"id" : "stm32cubemx::@768a070a0fe75716b479",
-					"jsonFile" : "target-stm32cubemx-Debug-7e01c90d2436a23f897e.json",
+					"jsonFile" : "target-stm32cubemx-Debug-ceaa1ca419ef8c53241d.json",
 					"name" : "stm32cubemx",
 					"projectIndex" : 0
 				}
@@ -80,21 +80,21 @@
 				{
 					"directoryIndex" : 1,
 					"id" : "FreeRTOS::@768a070a0fe75716b479",
-					"jsonFile" : "target-FreeRTOS-Debug-782ef2b11ff34f46c3c2.json",
+					"jsonFile" : "target-FreeRTOS-Debug-716c551ed22a7f49cd72.json",
 					"name" : "FreeRTOS",
 					"projectIndex" : 0
 				},
 				{
 					"directoryIndex" : 1,
 					"id" : "STM32_Drivers::@768a070a0fe75716b479",
-					"jsonFile" : "target-STM32_Drivers-Debug-a5fb88c6f71550e466f1.json",
+					"jsonFile" : "target-STM32_Drivers-Debug-1c8d2114bfdda55fa828.json",
 					"name" : "STM32_Drivers",
 					"projectIndex" : 0
 				},
 				{
 					"directoryIndex" : 0,
 					"id" : "work1::@6890427a1f51a3e7e1df",
-					"jsonFile" : "target-work1-Debug-46f3dc19ee0d69060051.json",
+					"jsonFile" : "target-work1-Debug-a8218501cfb9c58ca4c2.json",
 					"name" : "work1",
 					"projectIndex" : 0
 				}

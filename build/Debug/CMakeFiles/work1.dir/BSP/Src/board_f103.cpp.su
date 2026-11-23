@@ -1,25 +1,37 @@
-D:/STM32/work1/Core/Inc/error.hpp:20:19:static Status Status::Success()	4	static
-D:/STM32/work1/Core/Inc/error.hpp:24:19:static Status Status::Failure(ErrCode)	16	static
+D:/STM32/work1/Core/Inc/error.hpp:19:10:bool Status::IsOk() const	16	static
+D:/STM32/work1/Core/Inc/error.hpp:23:19:static Status Status::Success()	4	static
+D:/STM32/work1/Core/Inc/error.hpp:27:19:static Status Status::Failure(ErrCode)	16	static
 D:/STM32/work1/BSP/Inc/iuart.hpp:6:7:constexpr IUart::IUart()	16	static
 D:/STM32/work1/BSP/Inc/iuart.hpp:8:13:IUart::~IUart()	16	static
 D:/STM32/work1/BSP/Inc/iuart.hpp:8:13:virtual IUart::~IUart()	16	static
-D:/STM32/work1/BSP/Src/board_f103.cpp:12:5:{anonymous}::UartF103::UartF103(UART_HandleTypeDef*)	16	static
-D:/STM32/work1/BSP/Src/board_f103.cpp:14:12:virtual Status {anonymous}::UartF103::Init(uint32_t)	16	static
-D:/STM32/work1/BSP/Src/board_f103.cpp:19:12:virtual Status {anonymous}::UartF103::Write(const uint8_t*, size_t, uint32_t)	32	static
+D:/STM32/work1/BSP/Src/board_f103.cpp:13:5:{anonymous}::UartF103::UartF103(UART_HandleTypeDef*)	16	static
+D:/STM32/work1/BSP/Src/board_f103.cpp:15:12:virtual Status {anonymous}::UartF103::Init(uint32_t)	16	static
+D:/STM32/work1/BSP/Src/board_f103.cpp:20:12:virtual Status {anonymous}::UartF103::Write(const uint8_t*, size_t, uint32_t)	32	static
 D:/STM32/work1/BSP/Inc/igpio.hpp:5:7:constexpr IGpio::IGpio()	16	static
 D:/STM32/work1/BSP/Inc/igpio.hpp:7:13:IGpio::~IGpio()	16	static
 D:/STM32/work1/BSP/Inc/igpio.hpp:7:13:virtual IGpio::~IGpio()	16	static
-D:/STM32/work1/BSP/Src/board_f103.cpp:41:5:{anonymous}::GpioF103::GpioF103(GPIO_TypeDef*, uint16_t)	24	static
-D:/STM32/work1/BSP/Src/board_f103.cpp:43:12:virtual Status {anonymous}::GpioF103::Toggle()	16	static
-D:/STM32/work1/BSP/Src/board_f103.cpp:55:10:virtual void {anonymous}::DelayF103::Ms(uint32_t)	16	static
+D:/STM32/work1/BSP/Src/board_f103.cpp:42:5:{anonymous}::GpioF103::GpioF103(GPIO_TypeDef*, uint16_t)	24	static
+D:/STM32/work1/BSP/Src/board_f103.cpp:44:12:virtual Status {anonymous}::GpioF103::Toggle()	16	static
+D:/STM32/work1/BSP/Src/board_f103.cpp:56:10:virtual void {anonymous}::DelayF103::Ms(uint32_t)	16	static
+D:/STM32/work1/BSP/Inc/ii2c.hpp:8:7:constexpr II2c::II2c()	16	static
+D:/STM32/work1/BSP/Inc/ii2c.hpp:10:13:II2c::~II2c()	16	static
+D:/STM32/work1/BSP/Inc/ii2c.hpp:10:13:virtual II2c::~II2c()	16	static
+D:/STM32/work1/BSP/Src/board_f103.cpp:64:5:{anonymous}::I2cF103::I2cF103(I2C_HandleTypeDef*)	16	static
+D:/STM32/work1/BSP/Src/board_f103.cpp:66:12:virtual Status {anonymous}::I2cF103::Init(uint32_t)	16	static
+D:/STM32/work1/BSP/Src/board_f103.cpp:71:12:virtual Status {anonymous}::I2cF103::Write(uint8_t, const uint8_t*, size_t, uint32_t)	40	static
+D:/STM32/work1/BSP/Src/board_f103.cpp:84:12:virtual Status {anonymous}::I2cF103::Read(uint8_t, uint8_t*, size_t, uint32_t)	40	static
+D:/STM32/work1/BSP/Src/board_f103.cpp:97:12:virtual Status {anonymous}::I2cF103::WriteRead(uint8_t, const uint8_t*, size_t, uint8_t*, size_t, uint32_t)	48	static
+D:/STM32/work1/BSP/Src/board_f103.cpp:107:19:static Status {anonymous}::I2cF103::Map(HAL_StatusTypeDef)	16	static
 D:/STM32/work1/BSP/Inc/idelay.hpp:6:13:IDelay::~IDelay()	16	static
 D:/STM32/work1/BSP/Inc/idelay.hpp:6:13:virtual IDelay::~IDelay()	16	static
-D:/STM32/work1/BSP/Src/board_f103.cpp:68:8:Board& GetBoard()	4	static
-D:/STM32/work1/BSP/Src/board_f103.cpp:53:7:{anonymous}::DelayF103::~DelayF103()	16	static
-D:/STM32/work1/BSP/Src/board_f103.cpp:53:7:virtual {anonymous}::DelayF103::~DelayF103()	16	static
-D:/STM32/work1/BSP/Src/board_f103.cpp:39:7:{anonymous}::GpioF103::~GpioF103()	16	static
-D:/STM32/work1/BSP/Src/board_f103.cpp:39:7:virtual {anonymous}::GpioF103::~GpioF103()	16	static
-D:/STM32/work1/BSP/Src/board_f103.cpp:10:7:{anonymous}::UartF103::~UartF103()	16	static
-D:/STM32/work1/BSP/Src/board_f103.cpp:10:7:virtual {anonymous}::UartF103::~UartF103()	16	static
-D:/STM32/work1/BSP/Src/board_f103.cpp:70:1:void __static_initialization_and_destruction_0()	8	static
-D:/STM32/work1/BSP/Src/board_f103.cpp:70:1:cpp)	8	static
+D:/STM32/work1/BSP/Src/board_f103.cpp:130:8:Board& GetBoard()	4	static
+D:/STM32/work1/BSP/Src/board_f103.cpp:62:7:{anonymous}::I2cF103::~I2cF103()	16	static
+D:/STM32/work1/BSP/Src/board_f103.cpp:62:7:virtual {anonymous}::I2cF103::~I2cF103()	16	static
+D:/STM32/work1/BSP/Src/board_f103.cpp:54:7:{anonymous}::DelayF103::~DelayF103()	16	static
+D:/STM32/work1/BSP/Src/board_f103.cpp:54:7:virtual {anonymous}::DelayF103::~DelayF103()	16	static
+D:/STM32/work1/BSP/Src/board_f103.cpp:40:7:{anonymous}::GpioF103::~GpioF103()	16	static
+D:/STM32/work1/BSP/Src/board_f103.cpp:40:7:virtual {anonymous}::GpioF103::~GpioF103()	16	static
+D:/STM32/work1/BSP/Src/board_f103.cpp:11:7:{anonymous}::UartF103::~UartF103()	16	static
+D:/STM32/work1/BSP/Src/board_f103.cpp:11:7:virtual {anonymous}::UartF103::~UartF103()	16	static
+D:/STM32/work1/BSP/Src/board_f103.cpp:132:1:void __static_initialization_and_destruction_0()	8	static
+D:/STM32/work1/BSP/Src/board_f103.cpp:132:1:cpp)	8	static
