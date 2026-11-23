@@ -43,13 +43,13 @@
 			{
 				"command" : 1,
 				"file" : 0,
-				"line" : 72,
+				"line" : 74,
 				"parent" : 0
 			},
 			{
 				"command" : 2,
 				"file" : 0,
-				"line" : 55,
+				"line" : 56,
 				"parent" : 0
 			},
 			{
@@ -119,6 +119,10 @@
 				{
 					"backtrace" : 5,
 					"path" : "D:/STM32/work1/BSP/Inc"
+				},
+				{
+					"backtrace" : 5,
+					"path" : "D:/STM32/work1/Modules/Inc"
 				},
 				{
 					"backtrace" : 3,
@@ -206,6 +210,10 @@
 					"path" : "D:/STM32/work1/BSP/Inc"
 				},
 				{
+					"backtrace" : 5,
+					"path" : "D:/STM32/work1/Modules/Inc"
+				},
+				{
 					"backtrace" : 3,
 					"path" : "D:/STM32/work1/cmake/stm32cubemx/../../Core/Inc"
 				},
@@ -277,6 +285,10 @@
 					"path" : "D:/STM32/work1/BSP/Inc"
 				},
 				{
+					"backtrace" : 5,
+					"path" : "D:/STM32/work1/Modules/Inc"
+				},
+				{
 					"backtrace" : 3,
 					"path" : "D:/STM32/work1/cmake/stm32cubemx/../../Core/Inc"
 				},
@@ -321,7 +333,8 @@
 			"sourceIndexes" : 
 			[
 				8,
-				9
+				9,
+				10
 			]
 		}
 	],
@@ -397,7 +410,8 @@
 				5,
 				6,
 				8,
-				9
+				9,
+				10
 			]
 		},
 		{
@@ -411,7 +425,6 @@
 			"name" : "Object Libraries",
 			"sourceIndexes" : 
 			[
-				10,
 				11,
 				12,
 				13,
@@ -436,7 +449,8 @@
 				32,
 				33,
 				34,
-				35
+				35,
+				36
 			]
 		}
 	],
@@ -540,6 +554,16 @@
 			],
 			"compileGroupIndex" : 2,
 			"path" : "BSP/Src/board_f103.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 7,
+			"backtraces" : 
+			[
+				7
+			],
+			"compileGroupIndex" : 2,
+			"path" : "Modules/Src/mpu6050.cpp",
 			"sourceGroupIndex" : 0
 		},
 		{
