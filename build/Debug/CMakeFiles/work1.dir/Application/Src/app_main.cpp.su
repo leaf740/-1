@@ -6,8 +6,10 @@ D:/STM32/work1/Core/Inc/log.hpp:40:17:)	136	static
 D:/STM32/work1/Core/Inc/log.hpp:28:7:constexpr ILogSink::ILogSink()	16	static
 D:/STM32/work1/Core/Inc/log.hpp:30:13:ILogSink::~ILogSink()	16	static
 D:/STM32/work1/Core/Inc/log.hpp:30:13:virtual ILogSink::~ILogSink()	16	static
-D:/STM32/work1/Application/Src/app_main.cpp:13:5:{anonymous}::UartSink::UartSink(IUart&)	16	static
-D:/STM32/work1/Application/Src/app_main.cpp:15:10:virtual void {anonymous}::UartSink::Write(const char*, size_t)	32	static
-D:/STM32/work1/Application/Src/app_main.cpp:11:7:{anonymous}::UartSink::~UartSink()	16	static
-D:/STM32/work1/Application/Src/app_main.cpp:11:7:virtual {anonymous}::UartSink::~UartSink()	16	static
-D:/STM32/work1/Application/Src/app_main.cpp:25:17:void AppMain()	24	static
+D:/STM32/work1/Application/Src/app_main.cpp:16:5:{anonymous}::UartSink::UartSink(IUart&)	16	static
+D:/STM32/work1/Application/Src/app_main.cpp:18:10:virtual void {anonymous}::UartSink::Write(const char*, size_t)	32	static
+D:/STM32/work1/Application/Src/app_main.cpp:26:6:void {anonymous}::BlinkTask(void*)	24	static
+D:/STM32/work1/Application/Src/app_main.cpp:37:6:void {anonymous}::UartTask(void*)	40	static
+D:/STM32/work1/Application/Src/app_main.cpp:14:7:{anonymous}::UartSink::~UartSink()	16	static
+D:/STM32/work1/Application/Src/app_main.cpp:14:7:virtual {anonymous}::UartSink::~UartSink()	16	static
+D:/STM32/work1/Application/Src/app_main.cpp:53:17:void AppMain()	32	static

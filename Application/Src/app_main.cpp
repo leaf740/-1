@@ -78,9 +78,4 @@ extern "C" void AppMain(void) {
         for (;;) {
         }
     }
-
-    vTaskStartScheduler();
-
-    for (;;) {
-    }
 }
