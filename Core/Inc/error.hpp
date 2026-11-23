@@ -8,6 +8,9 @@ enum class ErrCode {
     Timeout,
     HardwareFault,
     NotInitialized,
+    Busy,
+    I2cNack,
+    DeviceNotFound,
 };
 
 struct Status {
@@ -32,6 +35,9 @@ inline const char* ToString(ErrCode e) {
     case ErrCode::Timeout: return "Timeout";
     case ErrCode::HardwareFault: return "HardwareFault";
     case ErrCode::NotInitialized: return "NotInitialized";
+    case ErrCode::Busy: return "Busy";
+    case ErrCode::I2cNack: return "I2cNack";
+    case ErrCode::DeviceNotFound: return "DeviceNotFound";
     default: return "Unknown";
     }
 }
