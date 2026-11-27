@@ -123,7 +123,9 @@ private:
 
 class CanF103 : public ICan {
 public:
-    CanF103(CAN_HandleTypeDef* h) : h_(h) {}
+    CanF103(CAN_HandleTypeDef* h) : h_(h) {
+        instance_ = this;
+    }
 
     Status Init(uint32_t bitrate, bool loopback) override {
         (void)bitrate;
@@ -166,6 +168,7 @@ public:
     }
 
     bool HasFrame() override {
+        OnRxPending();          // 即使没开中断，也主动把 FIFO 里的帧搬进环形缓冲
         return head_ != tail_;
     }
 
@@ -184,6 +187,10 @@ public:
             return Status::Failure(ErrCode::HardwareFault);
         }
         return Start();
+    }
+
+    static CanF103* FromHandle(CAN_HandleTypeDef* h) {
+        return (instance_ != nullptr && instance_->h_ == h) ? instance_ : nullptr;
     }
 
     void OnRxPending() {
@@ -237,12 +244,15 @@ private:
     }
 
     static constexpr uint8_t kBufSize = 8;
+    static CanF103* instance_;
 
     CAN_HandleTypeDef* h_;
     CanFrame buf_[kBufSize];
     volatile uint8_t head_{0};
     volatile uint8_t tail_{0};
 };
+
+CanF103* CanF103::instance_ = nullptr;
 
 UartF103 g_uart(&huart1);
 GpioF103 g_led(GPIOC, GPIO_PIN_13);
@@ -257,9 +267,7 @@ Board& GetBoard() {
 }
 
 extern "C" void HAL_CAN_RxFifo0MsgPendingCallback(CAN_HandleTypeDef* h) {
-    // 通过句柄找到实例
-    extern CanF103* GetCanInstance(CAN_HandleTypeDef*);
-    if (auto* c = GetCanInstance(h)) {
+    if (auto* c = CanF103::FromHandle(h)) {
         c->OnRxPending();
     }
 }

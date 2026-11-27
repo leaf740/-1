@@ -10,6 +10,8 @@
  
 extern "C" {
 volatile uint32_t g_can_rx_count = 0;
+volatile int g_can_init_err = 0;
+volatile int g_can_tx_err = 0;
 }
 
 namespace {
@@ -84,6 +86,43 @@ void SensorTask(void* arg) {
         vTaskDelayUntil(&last_wake, pdMS_TO_TICKS(10));
     }
 }
+
+void CanTask(void* arg) {
+    (void)arg;
+    Board& board = GetBoard();
+
+    uint8_t counter = 0;
+
+    for (;;) {
+        CanFrame tx{};
+        tx.id = 0x123;
+        tx.dlc = 1;
+        tx.data[0] = counter++;
+
+        Status s = board.can.Send(tx, 10);
+        if (!s.IsOk()) {
+            g_can_tx_err = static_cast<int>(s.code);
+            LOG_ERROR(s.code, "can send failed\r\n");
+        } else {
+            g_can_tx_err = 0;
+        }
+
+        if (board.can.HasFrame()) {
+            CanFrame rx{};
+            if (board.can.Receive(rx).IsOk()) {
+                ++g_can_rx_count;
+
+                LOG_INFO(ErrCode::Ok,
+                         "can rx id=0x%X data=%u\r\n",
+                         static_cast<unsigned>(rx.id),
+                         static_cast<unsigned>(rx.data[0]));
+            }
+        }
+
+        vTaskDelay(pdMS_TO_TICKS(100));
+    }
+}
+
 }
 
 extern "C" void AppMain(void) {
@@ -115,6 +154,12 @@ extern "C" void AppMain(void) {
     }
     g_imu = &imu;
 
+    Status can_status = board.can.Init(500000, true);  // true = Loopback
+    g_can_init_err = static_cast<int>(can_status.code);
+    if (!can_status.IsOk()) {
+        LOG_ERROR(can_status.code, "can init failed\r\n");
+    }
+
     BaseType_t ok = xTaskCreate(BlinkTask, "blink", 128, nullptr, 2, nullptr);
     if (ok != pdPASS) {
         LOG_ERROR(ErrCode::HardwareFault, "create blink task failed\r\n");
@@ -131,6 +176,13 @@ extern "C" void AppMain(void) {
     ok = xTaskCreate(SensorTask, "sensor", 256, nullptr, 3, nullptr);
     if (ok != pdPASS) {
         LOG_ERROR(ErrCode::HardwareFault, "create sensor task failed\r\n");
+        for (;;) {
+        }
+    }
+
+    ok = xTaskCreate(CanTask, "can", 256, nullptr, 2, nullptr);
+    if (ok != pdPASS) {
+        LOG_ERROR(ErrCode::HardwareFault, "create can task failed\r\n");
         for (;;) {
         }
     }

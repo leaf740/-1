@@ -1,6 +1,6 @@
-D:/STM32/work1/Core/Inc/error.hpp:19:10:bool Status::IsOk() const	16	static
-D:/STM32/work1/Core/Inc/error.hpp:23:19:static Status Status::Success()	4	static
-D:/STM32/work1/Core/Inc/error.hpp:27:19:static Status Status::Failure(ErrCode)	16	static
+D:/STM32/work1/Core/Inc/error.hpp:21:10:bool Status::IsOk() const	16	static
+D:/STM32/work1/Core/Inc/error.hpp:25:19:static Status Status::Success()	4	static
+D:/STM32/work1/Core/Inc/error.hpp:29:19:static Status Status::Failure(ErrCode)	16	static
 D:/STM32/work1/Modules/Src/mpu6050.cpp:11:9:int16_t {anonymous}::ToInt16(uint8_t, uint8_t)	16	static
 D:/STM32/work1/Modules/Src/mpu6050.cpp:17:8:Status Mpu6050::WriteReg(uint8_t, uint8_t)	40	static
 D:/STM32/work1/Modules/Src/mpu6050.cpp:22:8:Status Mpu6050::ReadReg(uint8_t, uint8_t&)	48	static
