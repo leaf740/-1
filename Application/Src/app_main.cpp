@@ -3,6 +3,7 @@
 #include "log.hpp"
 
 #include "FreeRTOS.h"
+#include "queue.h"
 #include "task.h"
 
 #include <cstdint>
@@ -33,6 +34,7 @@ namespace {
 const uint8_t kHello[] = "hello from F103\r\n";
 
 Mpu6050* g_imu = nullptr;
+QueueHandle_t g_imu_queue = nullptr;
 
 class UartSink : public ILogSink {
 public:
@@ -80,6 +82,16 @@ void UartTask(void* arg) {
             g_uart_rx_count += static_cast<uint32_t>(n);
         }
 
+        ImuSample sample{};
+        if (g_imu_queue != nullptr &&
+            xQueueReceive(g_imu_queue, &sample, 0) == pdPASS) {
+            LOG_INFO(ErrCode::Ok,
+                     "imu ax=%d ay=%d az=%d\r\n",
+                     static_cast<int>(sample.ax * 1000.0f),
+                     static_cast<int>(sample.ay * 1000.0f),
+                     static_cast<int>(sample.az * 1000.0f));
+        }
+
         vTaskDelayUntil(&last_wake, pdMS_TO_TICKS(1000));
     }
 }
@@ -101,6 +113,11 @@ void SensorTask(void* arg) {
                 g_imu_ay = static_cast<int>(d.ay * 1000.0f);
                 g_imu_az = static_cast<int>(d.az * 1000.0f);
                 g_imu_err = 0;
+
+                if (g_imu_queue != nullptr) {
+                    ImuSample sample = d;
+                    (void)xQueueOverwrite(g_imu_queue, &sample);
+                }
             } else {
                 g_imu_err = static_cast<int>(s.code);
             }
@@ -192,6 +209,11 @@ extern "C" void AppMain(void) {
         LOG_INFO(ErrCode::Ok, "mpu6050 ok\r\n");
     }
     g_imu = &imu;
+
+    g_imu_queue = xQueueCreate(1, sizeof(ImuSample));
+    if (g_imu_queue == nullptr) {
+        LOG_ERROR(ErrCode::HardwareFault, "create imu queue failed\r\n");
+    }
 
     static uint8_t who_am_i = 0;
     uint8_t who_reg = 0x75;

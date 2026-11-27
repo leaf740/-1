@@ -8,14 +8,14 @@ D:/STM32/work1/Modules/Inc/mpu6050.hpp:27:22:const ImuSample& Mpu6050::Data() co
 D:/STM32/work1/Core/Inc/log.hpp:28:7:constexpr ILogSink::ILogSink()	16	static
 D:/STM32/work1/Core/Inc/log.hpp:30:13:ILogSink::~ILogSink()	16	static
 D:/STM32/work1/Core/Inc/log.hpp:30:13:virtual ILogSink::~ILogSink()	16	static
-D:/STM32/work1/Application/Src/app_main.cpp:39:5:{anonymous}::UartSink::UartSink(IUart&)	16	static
-D:/STM32/work1/Application/Src/app_main.cpp:41:10:virtual void {anonymous}::UartSink::Write(const char*, size_t)	32	static
-D:/STM32/work1/Application/Src/app_main.cpp:49:6:void {anonymous}::OnI2cAsync(void*, Status)	16	static
-D:/STM32/work1/Application/Src/app_main.cpp:53:6:void {anonymous}::BlinkTask(void*)	24	static
-D:/STM32/work1/Application/Src/app_main.cpp:64:6:void {anonymous}::UartTask(void*)	64	static
-D:/STM32/work1/Application/Src/app_main.cpp:86:6:void {anonymous}::SensorTask(void*)	48	static
-D:/STM32/work1/Application/Src/app_main.cpp:125:6:void {anonymous}::CanTask(void*)	80	static
-D:/STM32/work1/Application/Src/app_main.cpp:37:7:{anonymous}::UartSink::~UartSink()	16	static
-D:/STM32/work1/Application/Src/app_main.cpp:37:7:virtual {anonymous}::UartSink::~UartSink()	16	static
-D:/STM32/work1/Application/Src/app_main.cpp:166:17:void AppMain()	64	static
+D:/STM32/work1/Application/Src/app_main.cpp:41:5:{anonymous}::UartSink::UartSink(IUart&)	16	static
+D:/STM32/work1/Application/Src/app_main.cpp:43:10:virtual void {anonymous}::UartSink::Write(const char*, size_t)	32	static
+D:/STM32/work1/Application/Src/app_main.cpp:51:6:void {anonymous}::OnI2cAsync(void*, Status)	16	static
+D:/STM32/work1/Application/Src/app_main.cpp:55:6:void {anonymous}::BlinkTask(void*)	24	static
+D:/STM32/work1/Application/Src/app_main.cpp:66:6:void {anonymous}::UartTask(void*)	96	static
+D:/STM32/work1/Application/Src/app_main.cpp:98:6:void {anonymous}::SensorTask(void*)	80	static
+D:/STM32/work1/Application/Src/app_main.cpp:142:6:void {anonymous}::CanTask(void*)	80	static
+D:/STM32/work1/Application/Src/app_main.cpp:39:7:{anonymous}::UartSink::~UartSink()	16	static
+D:/STM32/work1/Application/Src/app_main.cpp:39:7:virtual {anonymous}::UartSink::~UartSink()	16	static
+D:/STM32/work1/Application/Src/app_main.cpp:183:17:void AppMain()	64	static
 D:/Arm GNU/14.3 rel1/arm-none-eabi/include/c++/14.3.1/array:206:7:constexpr std::array<_Tp, _Nm>::value_type& std::array<_Tp, _Nm>::operator[](size_type) [with _Tp = unsigned char; unsigned int _Nm = 8]	16	static
