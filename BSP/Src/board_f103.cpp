@@ -9,12 +9,18 @@ extern CAN_HandleTypeDef hcan;
 
 namespace {
 
-class UartF103 : public IUart {
+class UartF103 final : public IUart {
 public:
-    UartF103(UART_HandleTypeDef* h) : h_(h) {}
+    explicit UartF103(UART_HandleTypeDef* h) : h_(h) {
+        instance_ = this;
+    }
 
     Status Init(uint32_t baudrate) override {
         (void)baudrate;
+
+        if (HAL_UART_Receive_IT(h_, &byte_, 1) != HAL_OK) {
+            return Status::Failure(ErrCode::HardwareFault);
+        }
         return Status::Success();
     }
 
@@ -23,8 +29,10 @@ public:
             return Status::Failure(ErrCode::InvalidArgument);
         }
 
-        HAL_StatusTypeDef r = HAL_UART_Transmit(h_, (uint8_t*)data,
-                                                (uint16_t)len, timeout_ms);
+        HAL_StatusTypeDef r = HAL_UART_Transmit(
+            h_, const_cast<uint8_t*>(data),
+            static_cast<uint16_t>(len), timeout_ms);
+
         if (r == HAL_TIMEOUT) {
             return Status::Failure(ErrCode::Timeout);
         }
@@ -34,9 +42,61 @@ public:
         return Status::Success();
     }
 
+    Status Read(uint8_t* data, size_t max_len,
+                size_t& out_len, uint32_t timeout_ms) override {
+        if (data == nullptr || max_len == 0) {
+            return Status::Failure(ErrCode::InvalidArgument);
+        }
+
+        out_len = 0;
+        const uint32_t start = HAL_GetTick();
+
+        while (out_len < max_len) {
+            if (tail_ != head_) {
+                data[out_len++] = rx_[tail_ & 0x7FU];
+                ++tail_;
+                continue;
+            }
+
+            if ((HAL_GetTick() - start) >= timeout_ms) {
+                break;
+            }
+        }
+
+        if (out_len == 0) {
+            return Status::Failure(ErrCode::Timeout);
+        }
+        return Status::Success();
+    }
+
+    static UartF103* FromHandle(UART_HandleTypeDef* h) {
+        return (instance_ != nullptr && instance_->h_ == h) ? instance_ : nullptr;
+    }
+
+    void OnRxCplt() {
+        const uint16_t next = static_cast<uint16_t>(head_ + 1U);
+
+        if (static_cast<uint16_t>(next - tail_) > 127U) {
+            ++tail_;
+        }
+
+        rx_[head_ & 0x7FU] = byte_;
+        head_ = next;
+
+        (void)HAL_UART_Receive_IT(h_, &byte_, 1);
+    }
+
 private:
     UART_HandleTypeDef* h_;
+    uint8_t rx_[128]{};
+    volatile uint16_t head_{0};
+    volatile uint16_t tail_{0};
+    uint8_t byte_{0};
+
+    static UartF103* instance_;
 };
+
+UartF103* UartF103::instance_ = nullptr;
 
 class GpioF103 : public IGpio {
 public:
@@ -266,6 +326,12 @@ Board g_board{g_uart, g_led, g_delay, g_i2c,g_can};
 
 Board& GetBoard() {
     return g_board;
+}
+
+extern "C" void HAL_UART_RxCpltCallback(UART_HandleTypeDef* h) {
+    if (auto* u = UartF103::FromHandle(h)) {
+        u->OnRxCplt();
+    }
 }
 
 extern "C" void HAL_CAN_RxFifo0MsgPendingCallback(CAN_HandleTypeDef* h) {

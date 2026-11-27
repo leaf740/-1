@@ -21,6 +21,8 @@ volatile int g_imu_ay = 0;
 volatile int g_imu_az = 0;
 volatile int g_imu_err = 0;
 volatile int g_imu_init_err = 0;
+
+volatile uint32_t g_uart_rx_count = 0;
 }
 
 namespace {
@@ -57,11 +59,20 @@ void UartTask(void* arg) {
     Board& board = GetBoard();
     TickType_t last_wake = xTaskGetTickCount();
 
+    uint8_t rx[16];
+
     for (;;) {
         Status s = board.uart.Write(kHello, sizeof(kHello) - 1, 100);
         if (!s.IsOk()) {
             LOG_ERROR(s.code, "uart write failed\r\n");
         }
+
+        size_t n = 0;
+        s = board.uart.Read(rx, sizeof(rx), n, 10);
+        if (s.IsOk()) {
+            g_uart_rx_count += static_cast<uint32_t>(n);
+        }
+
         vTaskDelayUntil(&last_wake, pdMS_TO_TICKS(1000));
     }
 }

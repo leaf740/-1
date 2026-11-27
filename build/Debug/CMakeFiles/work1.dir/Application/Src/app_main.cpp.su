@@ -8,13 +8,13 @@ D:/STM32/work1/Modules/Inc/mpu6050.hpp:27:22:const ImuSample& Mpu6050::Data() co
 D:/STM32/work1/Core/Inc/log.hpp:28:7:constexpr ILogSink::ILogSink()	16	static
 D:/STM32/work1/Core/Inc/log.hpp:30:13:ILogSink::~ILogSink()	16	static
 D:/STM32/work1/Core/Inc/log.hpp:30:13:virtual ILogSink::~ILogSink()	16	static
-D:/STM32/work1/Application/Src/app_main.cpp:34:5:{anonymous}::UartSink::UartSink(IUart&)	16	static
-D:/STM32/work1/Application/Src/app_main.cpp:36:10:virtual void {anonymous}::UartSink::Write(const char*, size_t)	32	static
-D:/STM32/work1/Application/Src/app_main.cpp:44:6:void {anonymous}::BlinkTask(void*)	24	static
-D:/STM32/work1/Application/Src/app_main.cpp:55:6:void {anonymous}::UartTask(void*)	40	static
-D:/STM32/work1/Application/Src/app_main.cpp:68:6:void {anonymous}::SensorTask(void*)	48	static
-D:/STM32/work1/Application/Src/app_main.cpp:107:6:void {anonymous}::CanTask(void*)	80	static
-D:/STM32/work1/Application/Src/app_main.cpp:32:7:{anonymous}::UartSink::~UartSink()	16	static
-D:/STM32/work1/Application/Src/app_main.cpp:32:7:virtual {anonymous}::UartSink::~UartSink()	16	static
-D:/STM32/work1/Application/Src/app_main.cpp:148:17:void AppMain()	40	static
+D:/STM32/work1/Application/Src/app_main.cpp:36:5:{anonymous}::UartSink::UartSink(IUart&)	16	static
+D:/STM32/work1/Application/Src/app_main.cpp:38:10:virtual void {anonymous}::UartSink::Write(const char*, size_t)	32	static
+D:/STM32/work1/Application/Src/app_main.cpp:46:6:void {anonymous}::BlinkTask(void*)	24	static
+D:/STM32/work1/Application/Src/app_main.cpp:57:6:void {anonymous}::UartTask(void*)	64	static
+D:/STM32/work1/Application/Src/app_main.cpp:79:6:void {anonymous}::SensorTask(void*)	48	static
+D:/STM32/work1/Application/Src/app_main.cpp:118:6:void {anonymous}::CanTask(void*)	80	static
+D:/STM32/work1/Application/Src/app_main.cpp:34:7:{anonymous}::UartSink::~UartSink()	16	static
+D:/STM32/work1/Application/Src/app_main.cpp:34:7:virtual {anonymous}::UartSink::~UartSink()	16	static
+D:/STM32/work1/Application/Src/app_main.cpp:159:17:void AppMain()	40	static
 D:/Arm GNU/14.3 rel1/arm-none-eabi/include/c++/14.3.1/array:206:7:constexpr std::array<_Tp, _Nm>::value_type& std::array<_Tp, _Nm>::operator[](size_type) [with _Tp = unsigned char; unsigned int _Nm = 8]	16	static
