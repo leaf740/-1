@@ -144,8 +144,10 @@ public:
         }
 
         const uint32_t start = HAL_GetTick();
+        uint32_t spins = 0;
         while (HAL_CAN_GetTxMailboxesFreeLevel(h_) == 0) {
-            if ((HAL_GetTick() - start) >= timeout_ms) {
+            if ((HAL_GetTick() - start) >= timeout_ms ||
+                ++spins > 1000000U) {
                 return Status::Failure(ErrCode::Timeout);
             }
         }

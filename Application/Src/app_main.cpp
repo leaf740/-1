@@ -10,8 +10,11 @@
  
 extern "C" {
 volatile uint32_t g_can_rx_count = 0;
+volatile uint32_t g_can_tx_count = 0;
+volatile uint32_t g_can_task_loops = 0;
 volatile int g_can_init_err = 0;
 volatile int g_can_tx_err = 0;
+volatile int g_can_task_created = 0;
 }
 
 namespace {
@@ -94,6 +97,8 @@ void CanTask(void* arg) {
     uint8_t counter = 0;
 
     for (;;) {
+        ++g_can_task_loops;
+
         CanFrame tx{};
         tx.id = 0x123;
         tx.dlc = 1;
@@ -105,6 +110,7 @@ void CanTask(void* arg) {
             LOG_ERROR(s.code, "can send failed\r\n");
         } else {
             g_can_tx_err = 0;
+            ++g_can_tx_count;
         }
 
         if (board.can.HasFrame()) {
@@ -186,4 +192,5 @@ extern "C" void AppMain(void) {
         for (;;) {
         }
     }
+    g_can_task_created = 1;
 }
