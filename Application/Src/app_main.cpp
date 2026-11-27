@@ -23,6 +23,9 @@ volatile int g_imu_err = 0;
 volatile int g_imu_init_err = 0;
 
 volatile uint32_t g_uart_rx_count = 0;
+
+volatile int g_i2c_async_status = -1;
+volatile int g_i2c_async_who = 0;
 }
 
 namespace {
@@ -42,6 +45,10 @@ public:
 private:
     IUart& uart_;
 };
+
+void OnI2cAsync(void*, Status s) {
+    g_i2c_async_status = static_cast<int>(s.code);
+}
 
 void BlinkTask(void* arg) {
     (void)arg;
@@ -185,6 +192,33 @@ extern "C" void AppMain(void) {
         LOG_INFO(ErrCode::Ok, "mpu6050 ok\r\n");
     }
     g_imu = &imu;
+
+    static uint8_t who_am_i = 0;
+    uint8_t who_reg = 0x75;
+    Status who_write = board.i2c.Write(0x68, &who_reg, 1, 100);
+
+    if (who_write.IsOk()) {
+        g_i2c_async_status = -1;
+
+        Status who_read = board.i2c.ReadAsync(
+            0x68, &who_am_i, 1, OnI2cAsync, nullptr);
+
+        if (who_read.IsOk()) {
+            for (int i = 0; i < 10 && g_i2c_async_status == -1; ++i) {
+                board.delay.Ms(10);
+            }
+
+            g_i2c_async_who = static_cast<int>(who_am_i);
+
+            if (g_i2c_async_status == -1) {
+                g_i2c_async_status = static_cast<int>(ErrCode::Timeout);
+            }
+        } else {
+            g_i2c_async_status = static_cast<int>(who_read.code);
+        }
+    } else {
+        g_i2c_async_status = static_cast<int>(who_write.code);
+    }
 
     Status can_status = board.can.Init(500000, true);  // true = Loopback
     g_can_init_err = static_cast<int>(can_status.code);

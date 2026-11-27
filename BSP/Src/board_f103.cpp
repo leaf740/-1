@@ -122,10 +122,19 @@ public:
 
 class I2cF103 : public II2c {
 public:
-    I2cF103(I2C_HandleTypeDef* h) : h_(h) {}
+    I2cF103(I2C_HandleTypeDef* h) : h_(h) {
+        instance_ = this;
+    }
 
     Status Init(uint32_t speed_hz) override {
         (void)speed_hz;
+
+        HAL_NVIC_SetPriority(I2C1_EV_IRQn, 5, 0);
+        HAL_NVIC_EnableIRQ(I2C1_EV_IRQn);
+
+        HAL_NVIC_SetPriority(I2C1_ER_IRQn, 5, 0);
+        HAL_NVIC_EnableIRQ(I2C1_ER_IRQn);
+
         return Status::Success();
     }
 
@@ -164,6 +173,52 @@ public:
         return Read(address, rx, rx_len, timeout_ms);
     }
 
+    Status ReadAsync(uint8_t address, uint8_t* data, size_t len,
+                     I2cCallback cb, void* ctx) override {
+        if (data == nullptr || len == 0) {
+            return Status::Failure(ErrCode::InvalidArgument);
+        }
+
+        cb_ = cb;
+        ctx_ = ctx;
+
+        if (HAL_I2C_Master_Receive_IT(
+                h_, static_cast<uint16_t>(address << 1U),
+                data, static_cast<uint16_t>(len)) != HAL_OK) {
+            cb_ = nullptr;
+            ctx_ = nullptr;
+            return Status::Failure(ErrCode::Busy);
+        }
+
+        return Status::Success();
+    }
+
+    static I2cF103* FromHandle(I2C_HandleTypeDef* h) {
+        return (instance_ != nullptr && instance_->h_ == h) ? instance_ : nullptr;
+    }
+
+    void OnRxCplt() {
+        auto cb = cb_;
+        auto ctx = ctx_;
+        cb_ = nullptr;
+        ctx_ = nullptr;
+
+        if (cb != nullptr) {
+            cb(ctx, Status::Success());
+        }
+    }
+
+    void OnError() {
+        auto cb = cb_;
+        auto ctx = ctx_;
+        cb_ = nullptr;
+        ctx_ = nullptr;
+
+        if (cb != nullptr) {
+            cb(ctx, Status::Failure(ErrCode::I2cNack));
+        }
+    }
+
 private:
     static Status Map(HAL_StatusTypeDef r) {
         if (r == HAL_OK) {
@@ -179,7 +234,13 @@ private:
     }
 
     I2C_HandleTypeDef* h_;
+    I2cCallback cb_{nullptr};
+    void* ctx_{nullptr};
+
+    static I2cF103* instance_;
 };
+
+I2cF103* I2cF103::instance_ = nullptr;
 
 class CanF103 : public ICan {
 public:
@@ -331,6 +392,26 @@ Board& GetBoard() {
 extern "C" void HAL_UART_RxCpltCallback(UART_HandleTypeDef* h) {
     if (auto* u = UartF103::FromHandle(h)) {
         u->OnRxCplt();
+    }
+}
+
+extern "C" void I2C1_EV_IRQHandler(void) {
+    HAL_I2C_EV_IRQHandler(&hi2c1);
+}
+
+extern "C" void I2C1_ER_IRQHandler(void) {
+    HAL_I2C_ER_IRQHandler(&hi2c1);
+}
+
+extern "C" void HAL_I2C_MasterRxCpltCallback(I2C_HandleTypeDef* h) {
+    if (auto* i = I2cF103::FromHandle(h)) {
+        i->OnRxCplt();
+    }
+}
+
+extern "C" void HAL_I2C_ErrorCallback(I2C_HandleTypeDef* h) {
+    if (auto* i = I2cF103::FromHandle(h)) {
+        i->OnError();
     }
 }
 

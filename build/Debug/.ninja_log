@@ -49,3 +49,7 @@
 30	207	8174998190543258	CMakeFiles/work1.dir/Application/Src/app_main.cpp.obj	ec2b8cf8f5008f25
 43	258	8174998190672143	CMakeFiles/work1.dir/BSP/Src/board_f103.cpp.obj	358262b0df3266e1
 259	440	8174998192826902	work1.elf	36eb94df48cea68e
+33	134	8175000061741104	CMakeFiles/work1.dir/Modules/Src/mpu6050.cpp.obj	ebed6d4928c3a8bf
+4	180	8175000061455779	CMakeFiles/work1.dir/Application/Src/app_main.cpp.obj	ec2b8cf8f5008f25
+19	247	8175000061595968	CMakeFiles/work1.dir/BSP/Src/board_f103.cpp.obj	358262b0df3266e1
+247	428	8175000063877257	work1.elf	36eb94df48cea68e
