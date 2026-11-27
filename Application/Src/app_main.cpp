@@ -15,6 +15,12 @@ volatile uint32_t g_can_task_loops = 0;
 volatile int g_can_init_err = 0;
 volatile int g_can_tx_err = 0;
 volatile int g_can_task_created = 0;
+
+volatile int g_imu_ax = 0;
+volatile int g_imu_ay = 0;
+volatile int g_imu_az = 0;
+volatile int g_imu_err = 0;
+volatile int g_imu_init_err = 0;
 }
 
 namespace {
@@ -70,16 +76,24 @@ void SensorTask(void* arg) {
             Status s = g_imu->Update();
             TickType_t now = xTaskGetTickCount();
 
+            if (s.IsOk()) {
+                const ImuSample& d = g_imu->Data();
+
+                g_imu_ax = static_cast<int>(d.ax * 1000.0f);
+                g_imu_ay = static_cast<int>(d.ay * 1000.0f);
+                g_imu_az = static_cast<int>(d.az * 1000.0f);
+                g_imu_err = 0;
+            } else {
+                g_imu_err = static_cast<int>(s.code);
+            }
+
             if ((now - last_log) >= pdMS_TO_TICKS(500)) {
                 last_log = now;
 
                 if (s.IsOk()) {
-                    const ImuSample& d = g_imu->Data();
                     LOG_INFO(ErrCode::Ok,
                              "ax=%d ay=%d az=%d\r\n",
-                             (int)(d.ax * 1000.0f),
-                             (int)(d.ay * 1000.0f),
-                             (int)(d.az * 1000.0f));
+                             g_imu_ax, g_imu_ay, g_imu_az);
                 } else {
                     LOG_WARN(s.code, "imu update failed\r\n");
                 }
@@ -153,6 +167,7 @@ extern "C" void AppMain(void) {
 
     static Mpu6050 imu(board.i2c, 0x68);
     Status imu_status = imu.Init();
+    g_imu_init_err = static_cast<int>(imu_status.code);
     if (!imu_status.IsOk()) {
         LOG_WARN(imu_status.code, "mpu6050 init failed\r\n");
     } else {
