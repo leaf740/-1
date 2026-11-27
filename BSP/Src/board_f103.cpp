@@ -4,6 +4,7 @@
 extern "C" {
 extern UART_HandleTypeDef huart1;
 extern I2C_HandleTypeDef hi2c1;
+extern CAN_HandleTypeDef hcan;
 }
 
 namespace {
@@ -120,13 +121,145 @@ private:
     I2C_HandleTypeDef* h_;
 };
 
+class CanF103 : public ICan {
+public:
+    CanF103(CAN_HandleTypeDef* h) : h_(h) {}
+
+    Status Init(uint32_t bitrate, bool loopback) override {
+        (void)bitrate;
+
+        (void)HAL_CAN_Stop(h_);
+        h_->Init.Mode = loopback ? CAN_MODE_LOOPBACK : CAN_MODE_NORMAL;
+        if (HAL_CAN_Init(h_) != HAL_OK) {
+            return Status::Failure(ErrCode::HardwareFault);
+        }
+        return Start();
+    }
+
+    Status Send(const CanFrame& frame, uint32_t timeout_ms) override {
+        if (frame.dlc > 8 || frame.id > 0x7FF) {
+            return Status::Failure(ErrCode::InvalidArgument);
+        }
+
+        const uint32_t start = HAL_GetTick();
+        while (HAL_CAN_GetTxMailboxesFreeLevel(h_) == 0) {
+            if ((HAL_GetTick() - start) >= timeout_ms) {
+                return Status::Failure(ErrCode::Timeout);
+            }
+        }
+
+        CAN_TxHeaderTypeDef tx{};
+        tx.StdId = frame.id;
+        tx.ExtId = 0;
+        tx.IDE = CAN_ID_STD;
+        tx.RTR = CAN_RTR_DATA;
+        tx.DLC = frame.dlc;
+        tx.TransmitGlobalTime = DISABLE;
+
+        uint32_t mailbox = 0;
+        if (HAL_CAN_AddTxMessage(h_, &tx,
+                                 (uint8_t*)frame.data.data(),
+                                 &mailbox) != HAL_OK) {
+            return Status::Failure(ErrCode::HardwareFault);
+        }
+        return Status::Success();
+    }
+
+    bool HasFrame() override {
+        return head_ != tail_;
+    }
+
+    Status Receive(CanFrame& frame) override {
+        if (head_ == tail_) {
+            return Status::Failure(ErrCode::Timeout);
+        }
+        frame = buf_[tail_];
+        tail_ = (uint8_t)((tail_ + 1) % kBufSize);
+        return Status::Success();
+    }
+
+    Status RecoverBusOff() override {
+        (void)HAL_CAN_Stop(h_);
+        if (HAL_CAN_Init(h_) != HAL_OK) {
+            return Status::Failure(ErrCode::HardwareFault);
+        }
+        return Start();
+    }
+
+    void OnRxPending() {
+        while (HAL_CAN_GetRxFifoFillLevel(h_, CAN_RX_FIFO0) > 0) {
+            CAN_RxHeaderTypeDef rx{};
+            uint8_t data[8]{};
+
+            if (HAL_CAN_GetRxMessage(h_, CAN_RX_FIFO0, &rx, data) != HAL_OK) {
+                return;
+            }
+
+            CanFrame frame{};
+            frame.id = rx.StdId;
+            frame.dlc = (uint8_t)rx.DLC;
+            for (uint8_t i = 0; i < frame.dlc && i < 8; ++i) {
+                frame.data[i] = data[i];
+            }
+
+            uint8_t next = (uint8_t)((head_ + 1) % kBufSize);
+            if (next != tail_) {          // 满了就丢新帧，别覆盖正在读的
+                buf_[head_] = frame;
+                head_ = next;
+            }
+        }
+    }
+
+private:
+    Status Start() {
+        CAN_FilterTypeDef filter{};
+        filter.FilterBank = 0;
+        filter.FilterMode = CAN_FILTERMODE_IDMASK;
+        filter.FilterScale = CAN_FILTERSCALE_32BIT;
+        filter.FilterIdHigh = 0;
+        filter.FilterIdLow = 0;
+        filter.FilterMaskIdHigh = 0;
+        filter.FilterMaskIdLow = 0;
+        filter.FilterFIFOAssignment = CAN_RX_FIFO0;
+        filter.FilterActivation = ENABLE;
+
+        if (HAL_CAN_ConfigFilter(h_, &filter) != HAL_OK) {
+            return Status::Failure(ErrCode::HardwareFault);
+        }
+        if (HAL_CAN_Start(h_) != HAL_OK) {
+            return Status::Failure(ErrCode::HardwareFault);
+        }
+        if (HAL_CAN_ActivateNotification(
+                h_, CAN_IT_RX_FIFO0_MSG_PENDING) != HAL_OK) {
+            return Status::Failure(ErrCode::HardwareFault);
+        }
+        return Status::Success();
+    }
+
+    static constexpr uint8_t kBufSize = 8;
+
+    CAN_HandleTypeDef* h_;
+    CanFrame buf_[kBufSize];
+    volatile uint8_t head_{0};
+    volatile uint8_t tail_{0};
+};
+
 UartF103 g_uart(&huart1);
 GpioF103 g_led(GPIOC, GPIO_PIN_13);
 DelayF103 g_delay;
 I2cF103 g_i2c(&hi2c1);
-Board g_board{g_uart, g_led, g_delay, g_i2c};
+CanF103 g_can(&hcan);
+Board g_board{g_uart, g_led, g_delay, g_i2c,g_can};
 }
 
 Board& GetBoard() {
     return g_board;
+}
+
+extern "C" void HAL_CAN_RxFifo0MsgPendingCallback(CAN_HandleTypeDef* h) {
+    // 通过句柄找到实例
+    extern CanF103* GetCanInstance(CAN_HandleTypeDef*);
+    if (auto* c = GetCanInstance(h)) {
+        c->OnRxPending();
+    }
 }

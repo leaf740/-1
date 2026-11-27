@@ -11,6 +11,8 @@ enum class ErrCode {
     Busy,
     I2cNack,
     DeviceNotFound,
+    CanTxTimeout,
+    CanBusOff,
 };
 
 struct Status {
@@ -38,6 +40,8 @@ inline const char* ToString(ErrCode e) {
     case ErrCode::Busy: return "Busy";
     case ErrCode::I2cNack: return "I2cNack";
     case ErrCode::DeviceNotFound: return "DeviceNotFound";
+    case ErrCode::CanTxTimeout: return "CanTxTimeout";
+    case ErrCode::CanBusOff: return "CanBusOff";
     default: return "Unknown";
     }
 }

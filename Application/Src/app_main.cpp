@@ -7,6 +7,10 @@
 
 #include <cstdint>
 #include "mpu6050.hpp"
+ 
+extern "C" {
+volatile uint32_t g_can_rx_count = 0;
+}
 
 namespace {
 
