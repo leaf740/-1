@@ -22,6 +22,8 @@ volatile int g_imu_ay = 0;
 volatile int g_imu_az = 0;
 volatile int g_imu_err = 0;
 volatile int g_imu_init_err = 0;
+volatile uint32_t g_imu_task_loops = 0;
+volatile uint32_t g_imu_update_ok = 0;
 
 volatile uint32_t g_uart_rx_count = 0;
 
@@ -98,11 +100,14 @@ void SensorTask(void* arg) {
     TickType_t last_log = last_wake;
 
     for (;;) {
+        ++g_imu_task_loops;
+
         if (g_imu != nullptr) {
             Status s = g_imu->Update();
             TickType_t now = xTaskGetTickCount();
 
             if (s.IsOk()) {
+                ++g_imu_update_ok;
                 const ImuSample& d = g_imu->Data();
 
                 g_imu_ax = static_cast<int>(d.ax * 1000.0f);

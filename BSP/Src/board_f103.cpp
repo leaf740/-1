@@ -129,11 +129,10 @@ public:
     Status Init(uint32_t speed_hz) override {
         (void)speed_hz;
 
-        HAL_NVIC_SetPriority(I2C1_EV_IRQn, 5, 0);
-        HAL_NVIC_EnableIRQ(I2C1_EV_IRQn);
-
-        HAL_NVIC_SetPriority(I2C1_ER_IRQn, 5, 0);
-        HAL_NVIC_EnableIRQ(I2C1_ER_IRQn);
+        // 先用阻塞 I2C 读 MPU6050，避免中断和阻塞读互相干扰。
+        // I2C 中断读功能保留在 ReadAsync 里，等 MPU6050 数据正常后再单独打开。
+        HAL_NVIC_DisableIRQ(I2C1_EV_IRQn);
+        HAL_NVIC_DisableIRQ(I2C1_ER_IRQn);
 
         return Status::Success();
     }
