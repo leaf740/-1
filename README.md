@@ -67,13 +67,15 @@ IMU:  ax=8813 mg  ay=603 mg  az=-3888 mg
 
 ## 演示视频
 
-放在：
+分成三段：
 
 ```text
-video/demo.mp4
+video/demo_hardware.mp4
+video/demo_hardware_2.mp4
+video/demo_screen.mp4
 ```
 
-录制要求见 `video/README.md`。
+视频都在 100MB 以下，直接提交，不用 Git LFS。说明见 `video/README.md`。
 
 ## 还没完成的
 

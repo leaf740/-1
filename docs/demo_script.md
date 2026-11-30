@@ -58,4 +58,4 @@ grep -R "HAL_\|stm32f1xx_hal" Application Modules BSP/Inc
 - 录之前先 `cmake --build --preset Debug`，确认 0 error。
 - Ozone 的 Watched Data 提前加好，录的时候不要现找。
 - 串口助手先打开，避免录的时候找不到 COM 口。
-- 视频放 `video/demo.mp4`。
+- 实物放 `video/demo_hardware.mp4` / `video/demo_hardware_2.mp4`，录屏放 `video/demo_screen.mp4`。
