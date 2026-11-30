@@ -48,10 +48,6 @@ private:
     IUart& uart_;
 };
 
-void OnI2cAsync(void*, Status s) {
-    g_i2c_async_status = static_cast<int>(s.code);
-}
-
 void BlinkTask(void* arg) {
     (void)arg;
     Board& board = GetBoard();
@@ -215,32 +211,9 @@ extern "C" void AppMain(void) {
         LOG_ERROR(ErrCode::HardwareFault, "create imu queue failed\r\n");
     }
 
-    static uint8_t who_am_i = 0;
-    uint8_t who_reg = 0x75;
-    Status who_write = board.i2c.Write(0x68, &who_reg, 1, 100);
-
-    if (who_write.IsOk()) {
-        g_i2c_async_status = -1;
-
-        Status who_read = board.i2c.ReadAsync(
-            0x68, &who_am_i, 1, OnI2cAsync, nullptr);
-
-        if (who_read.IsOk()) {
-            for (int i = 0; i < 10 && g_i2c_async_status == -1; ++i) {
-                board.delay.Ms(10);
-            }
-
-            g_i2c_async_who = static_cast<int>(who_am_i);
-
-            if (g_i2c_async_status == -1) {
-                g_i2c_async_status = static_cast<int>(ErrCode::Timeout);
-            }
-        } else {
-            g_i2c_async_status = static_cast<int>(who_read.code);
-        }
-    } else {
-        g_i2c_async_status = static_cast<int>(who_write.code);
-    }
+    // I2C 中断读测试先放到 Ozone 里手动做。
+    // 这里不要在启动阶段用 HAL_Delay 等待，否则 HAL 时基异常时会卡在 AppMain，
+    // 后面的 CAN 和 FreeRTOS 任务都起不来。
 
     Status can_status = board.can.Init(500000, true);  // true = Loopback
     g_can_init_err = static_cast<int>(can_status.code);
