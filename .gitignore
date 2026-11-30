@@ -1,0 +1,8 @@
+# build output
+build/
+
+# office temp files
+*.docx
+
+# editor/debug local files
+*.launch

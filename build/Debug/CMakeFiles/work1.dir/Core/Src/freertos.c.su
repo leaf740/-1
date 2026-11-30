@@ -1,2 +1,0 @@
-D:/STM32/work1/Core/Src/freertos.c:62:13:vApplicationStackOverflowHook	16	static
-D:/STM32/work1/Core/Src/freertos.c:74:6:vApplicationGetIdleTaskMemory	24	static
